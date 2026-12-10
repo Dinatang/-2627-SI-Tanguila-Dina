@@ -1,5 +1,5 @@
 # Guía de la tarea
 
-Aquí va el PDF con la guía oficial de la tarea.
+- [guia_practica_UEA-L-UFPTI-015_1_Seguridad Informática.pdf](guia_practica_UEA-L-UFPTI-015_1_Seguridad%20Inform%C3%A1tica.pdf): Guía de Prácticas #01 oficial.
 
-El análisis de la guía (objetivo, requisitos, contenido de cada entrega y criterios de evaluación) se escribe en el [README principal](../README.md).
+El análisis de la guía (objetivo, actividades, formato del informe, video y plan de entregas) está en el [README principal](../README.md#análisis-de-la-guía).
