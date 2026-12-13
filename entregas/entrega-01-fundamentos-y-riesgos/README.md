@@ -1,0 +1,45 @@
+# Entrega 01: Fundamentos, entorno organizacional y gestión de riesgos
+
+**Semanas (aprox.):** 1–4 · **Secciones de la guía:** 1, 2 y 3
+
+Es el punto de partida: aquí se elige la organización que se usará en todo el proyecto.
+
+## Qué cubriremos en esta etapa
+
+### Sección 1. Caracterización del entorno organizacional y activos
+- Elegir la organización (real o ficticia) y describirla: actividad, usuarios, áreas, servicios, sistemas, conectividad y necesidades de protección.
+- Inventariar los activos: equipos, servidores, BD, aplicaciones web, autenticación, información sensible, redes, móviles y nube.
+- Clasificar los activos según confidencialidad, integridad y disponibilidad.
+- Diagrama general del entorno tecnológico (Draw.io u otro).
+
+### Sección 2. Fundamentos, modelos y estándares
+- Conceptos aplicados al caso: CIA, autenticación, autorización, trazabilidad, no repudio y continuidad.
+- Relación con ISO/IEC 27001, ISO/IEC 27002, NIST CSF y políticas internas.
+- Medidas de seguridad físicas y lógicas.
+- Tabla activo–amenaza–vulnerabilidad–impacto–control.
+
+### Sección 3. Gestión del riesgo, amenazas y vulnerabilidades
+- Amenazas internas y externas, y perfiles de atacantes.
+- Matriz de riesgos: activo, amenaza, vulnerabilidad, probabilidad, impacto, nivel y tratamiento.
+- Priorización de riesgos y tipo de control (preventivo, correctivo o de monitoreo).
+
+> Detalle completo en la [guía](../../guia/Guia_Practicas_01_Seguridad_Informatica.pdf) y su análisis en el [README principal](../../README.md).
+
+## Qué se entrega
+
+| Carpeta | Contenido |
+|---------|-----------|
+| [documento/](documento/) | Informe de avance en formato UEA: introducción, desarrollo, resultados, conclusiones, bibliografía (APA 7) y anexos. |
+| [presentacion/](presentacion/) | Diapositivas de apoyo para exponer. |
+| [guion-video/](guion-video/) | Guion cronometrado para grabar el video. |
+| [evidencias/](evidencias/) | Diagramas, matrices, scripts y capturas. |
+
+## Estado
+
+- [ ] Organización elegida
+- [ ] Inventario, clasificación de activos y diagrama general
+- [ ] Tabla activo–amenaza–vulnerabilidad–impacto–control
+- [ ] Matriz de riesgos y priorización
+- [ ] Documento de avance
+- [ ] Presentación
+- [ ] Guion y video

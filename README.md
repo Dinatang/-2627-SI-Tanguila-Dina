@@ -4,31 +4,44 @@ Proyecto de la asignatura **Seguridad Informática (UEA-L-UFPTI-015)**, Universi
 
 El proyecto se desarrolla en **cuatro entregas parciales e incrementales**. Cada una parte de lo logrado en la anterior e incluye un documento de avance, un video con su guion y diapositivas.
 
+## Estado del proyecto
+
+| Aspecto | Estado |
+|---------|--------|
+| Organización del caso de estudio | ⏳ **Aún no definida** (real o ficticia) |
+| Modalidad | ⏳ Por definir: individual o grupo (máx. 3) |
+| Estructura base del repositorio | ✅ Lista |
+| Entrega 01 · Fundamentos y riesgos | ⏳ No iniciada |
+| Entrega 02 · Seguridad web | ⏳ No iniciada |
+| Entrega 03 · Seguridad en bases de datos | ⏳ No iniciada |
+| Entrega 04 · Redes y propuesta final | ⏳ No iniciada |
+
 ## Estructura del repositorio
 
 ```
 .
-├── README.md              ← este archivo (incluye el análisis de la guía)
-├── Guia/                  ← PDF con la guía de la tarea
-└── Entregas/
-    ├── Entrega-01/        ← Act. 1–2: organización, activos y estándares
-    ├── Entrega-02/        ← Act. 3–4: riesgos y seguridad web
-    ├── Entrega-03/        ← Act. 5–6: bases de datos y redes LAN / Wi-Fi
-    └── Entrega-04/        ← Act. 7–9: tráfico, propuesta integral e informe final
-        ├── README.md          qué se hace en la etapa
-        ├── documento-avance/
-        ├── video/
-        ├── diapositivas/
-        └── evidencias/
+├── README.md                                  ← análisis de la guía y hoja de ruta
+├── guia/
+│   ├── Guia_Practicas_01_Seguridad_Informatica.pdf
+│   └── INSTRUCCIONES_BASE_ESTUDIANTES.md
+└── entregas/
+    ├── README.md                              ← metodología incremental
+    ├── entrega-01-fundamentos-y-riesgos/      ← secciones 1, 2 y 3
+    ├── entrega-02-seguridad-web/              ← acumulado + sección 4
+    ├── entrega-03-seguridad-bases-datos/      ← acumulado + sección 5
+    └── entrega-04-redes-y-propuesta-final/    ← acumulado + secciones 6, 7, 8 y 9
+        ├── README.md
+        ├── documento/        informe de avance (formato UEA)
+        ├── presentacion/     diapositivas
+        ├── guion-video/      guion cronometrado del video
+        └── evidencias/       diagramas, matrices, scripts y capturas
 ```
-
-Cada carpeta de entrega tiene un README con lo que se hará en esa etapa. Ver [Entregas/](Entregas/).
 
 ---
 
 ## Análisis de la guía
 
-Fuente: [Guia/guia_practica_UEA-L-UFPTI-015_1_Seguridad Informática.pdf](Guia/)
+Fuente: [guia/Guia_Practicas_01_Seguridad_Informatica.pdf](guia/Guia_Practicas_01_Seguridad_Informatica.pdf)
 
 ### Datos generales
 
@@ -91,16 +104,16 @@ Escenario organizacional · activos identificados · matriz de riesgos · análi
 - **Prohibido** escanear, probar o acceder a sistemas reales sin autorización expresa.
 - La inyección SQL se analiza **de forma conceptual y preventiva**.
 
-### Plan de entregas propuesto
+### Hoja de ruta: 4 entregas incrementales
 
-La guía no fija entregas intermedias: indica que las actividades se hacen de la semana 1 a la 15 y que todo se presenta en la semana 16. Esta división en cuatro entregas es una propuesta para avanzar de forma ordenada:
+La guía solo fija la entrega final (semana 16). Para avanzar de forma ordenada, el trabajo se divide en 4 entregas acumulativas alineadas con los bloques de la guía. Ver [entregas/](entregas/).
 
-| Entrega | Semanas (aprox.) | Actividades | Resultado |
-|---------|------------------|-------------|-----------|
-| [1](Entregas/Entrega-01/) | 1–4 | 1 y 2 | Organización definida, activos, diagrama general, estándares y tabla de controles |
-| [2](Entregas/Entrega-02/) | 5–8 | 3 y 4 | Matriz de riesgos y análisis de seguridad web con laboratorio y ZAP |
-| [3](Entregas/Entrega-03/) | 9–12 | 5 y 6 | Seguridad de la base de datos y topología LAN/Wi-Fi segura |
-| [4](Entregas/Entrega-04/) | 13–16 | 7, 8 y 9 | Análisis de tráfico, propuesta integral, informe final y video de 10–15 min |
+| Entrega | Semanas (aprox.) | Secciones | Resultado |
+|---------|------------------|-----------|-----------|
+| [01 · Fundamentos y riesgos](entregas/entrega-01-fundamentos-y-riesgos/) | 1–4 | 1, 2 y 3 | Organización, activos, diagrama general, estándares, tabla de controles y matriz de riesgos |
+| [02 · Seguridad web](entregas/entrega-02-seguridad-web/) | 5–8 | acumulado + 4 | Arquitectura web, análisis OWASP y revisión con ZAP sobre un laboratorio |
+| [03 · Bases de datos](entregas/entrega-03-seguridad-bases-datos/) | 9–12 | acumulado + 5 | Roles y privilegios, controles en el SGBD y prevención de inyección SQL |
+| [04 · Redes y propuesta final](entregas/entrega-04-redes-y-propuesta-final/) | 13–16 | acumulado + 6, 7, 8 y 9 | Topología LAN/Wi-Fi, análisis de tráfico, propuesta integral, informe final y video de 10–15 min |
 
 ### Decisiones pendientes antes de empezar
 
