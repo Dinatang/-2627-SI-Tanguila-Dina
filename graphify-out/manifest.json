@@ -1,0 +1,68 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1797190914.055376,
+    "seen": 1797191243.3112435,
+    "ast_hash": "cb4a941a9b031eeeaada96b2cd2a875b",
+    "semantic_hash": "cb4a941a9b031eeeaada96b2cd2a875b"
+  },
+  "CLAUDE.md": {
+    "mtime": 1797190914.0531173,
+    "seen": 1797191243.3112435,
+    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
+    "semantic_hash": "83002ea5db332b40a385c8bc35c52169"
+  },
+  "README.md": {
+    "mtime": 1797190603.130025,
+    "seen": 1797191243.3112435,
+    "ast_hash": "399cf4258a4f907c1100a97c902ec512",
+    "semantic_hash": "399cf4258a4f907c1100a97c902ec512"
+  },
+  "entregas/README.md": {
+    "mtime": 1797190589.9821424,
+    "seen": 1797191243.3112435,
+    "ast_hash": "f639f8b6f3b46598d87b8bdae4c768b3",
+    "semantic_hash": "f639f8b6f3b46598d87b8bdae4c768b3"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
+    "mtime": 1797190589.8553607,
+    "seen": 1797191243.3112435,
+    "ast_hash": "98d2ca29abcf5d599b2202ba6a1d8402",
+    "semantic_hash": "98d2ca29abcf5d599b2202ba6a1d8402"
+  },
+  "entregas/entrega-02-seguridad-web/README.md": {
+    "mtime": 1797190589.8887165,
+    "seen": 1797191243.3112435,
+    "ast_hash": "2d46d3e55ebced8f67f07dcc7c30f99a",
+    "semantic_hash": "2d46d3e55ebced8f67f07dcc7c30f99a"
+  },
+  "entregas/entrega-03-seguridad-bases-datos/README.md": {
+    "mtime": 1797190589.921565,
+    "seen": 1797191243.3112435,
+    "ast_hash": "f3f9d36e77533fcf9ab32af7f9564709",
+    "semantic_hash": "f3f9d36e77533fcf9ab32af7f9564709"
+  },
+  "entregas/entrega-04-redes-y-propuesta-final/README.md": {
+    "mtime": 1797190589.9509482,
+    "seen": 1797191243.3112435,
+    "ast_hash": "1c4e4b817df4a2e8ee4b82adeeb8546f",
+    "semantic_hash": "1c4e4b817df4a2e8ee4b82adeeb8546f"
+  },
+  "guia/INSTRUCCIONES_BASE_ESTUDIANTES.md": {
+    "mtime": 1797190563.066871,
+    "seen": 1797191243.3112435,
+    "ast_hash": "412831da27ed3f95c3ad9a0ff2a22d43",
+    "semantic_hash": "412831da27ed3f95c3ad9a0ff2a22d43"
+  },
+  "guia/README.md": {
+    "mtime": 1797190590.013186,
+    "seen": 1797191243.3112435,
+    "ast_hash": "acbd8efa7cbd949336d2de4147d17de7",
+    "semantic_hash": "acbd8efa7cbd949336d2de4147d17de7"
+  },
+  "guia/Guia_Practicas_01_Seguridad_Informatica.pdf": {
+    "mtime": 1796863268.5652437,
+    "seen": 1797191243.3112435,
+    "ast_hash": "081ae94609386aaec2832a2e6e002f77",
+    "semantic_hash": "081ae94609386aaec2832a2e6e002f77"
+  }
+}
