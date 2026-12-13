@@ -1,16 +1,4 @@
 {
-  ".claude/settings.json": {
-    "mtime": 1797190914.055376,
-    "seen": 1797191243.3112435,
-    "ast_hash": "cb4a941a9b031eeeaada96b2cd2a875b",
-    "semantic_hash": "cb4a941a9b031eeeaada96b2cd2a875b"
-  },
-  "CLAUDE.md": {
-    "mtime": 1797190914.0531173,
-    "seen": 1797191243.3112435,
-    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
-    "semantic_hash": "83002ea5db332b40a385c8bc35c52169"
-  },
   "README.md": {
     "mtime": 1797190603.130025,
     "seen": 1797191243.3112435,
