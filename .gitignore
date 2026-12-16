@@ -14,3 +14,6 @@ Thumbs.db
 desktop.ini
 ~$*
 *.tmp
+
+# --- Datos LOTAIP originales (contienen nombres de servidores publicos) ---
+entregas/**/datos-lotaip/raw/
