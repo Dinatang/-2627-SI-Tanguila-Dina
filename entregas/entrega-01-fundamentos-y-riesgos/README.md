@@ -38,7 +38,7 @@ Es el punto de partida: aquí se elige la organización que se usará en todo el
 
 - [x] Organización elegida: **Hospital General Francisco de Orellana** (MSP), ver [levantamiento de información pública](evidencias/levantamiento-informacion-publica.md)
 - [x] Inventario y clasificación de activos: [inventario-activos.md](evidencias/inventario-activos.md)
-- [ ] Diagrama general del entorno tecnológico
+- [x] Diagrama general del entorno tecnológico: [SVG](evidencias/diagramas/entorno-tecnologico.svg) · [editable draw.io](evidencias/diagramas/entorno-tecnologico.drawio)
 - [ ] Tabla activo–amenaza–vulnerabilidad–impacto–control
 - [ ] Matriz de riesgos y priorización
 - [ ] Documento de avance
