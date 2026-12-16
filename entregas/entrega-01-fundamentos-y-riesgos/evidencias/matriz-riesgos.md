@@ -14,16 +14,37 @@ Actividad 3 de la guía. Parte de la [tabla activo–amenaza–control](tabla-ac
 | **Externas, de terceros** | Caída de plataformas del MSP, accesos remotos de proveedores de mantenimiento | R19, R20 |
 | **Ambientales y técnicas** | Cortes eléctricos, calor y humedad, inundaciones, caída del enlace de Internet | R05, R12, R17, R18 |
 
+### Amenazas que pide la guía (3.1)
+
+| Amenaza de la guía | Tipo | Cómo se presenta en el HGFO | Riesgos |
+|---|---|---|---|
+| Malware | Externa | Ransomware en estaciones, servidores y equipos biomédicos | R02, R03, R06 |
+| Phishing | Externa | Correos dirigidos al personal, cuyos correos son públicos en la LOTAIP **[R]** | R09 |
+| Accesos no autorizados | Interna y externa | Mirar historias clínicas ajenas, entrar al cuarto de equipos o a la red | R01, R14, R15, R16 |
+| Pérdida de información | Interna y externa | Respaldos cifrados o fallidos, fuga por USB, robo de laptops | R03, R08, R23 |
+| Robo de credenciales | Externa | Phishing y contraseñas compartidas; cuentas de administrador | R09, R10 |
+| Ingeniería social | Externa | Llamadas o correos que piden datos o contraseñas | R09, R22 |
+| Errores humanos | Interna | Datos mal registrados, envíos por error, sesiones abiertas | R04, R22 |
+| Fallas de configuración | Interna | Reglas del firewall permisivas, puertos de red activos | R13, R15 |
+| Ataques a servicios web | Externa | Contra los servicios expuestos, como el correo, la VPN o las interfaces web del LIS y el PACS | R13, R19 *(a fondo en la Entrega 02)* |
+| Ataques a bases de datos | Externa e interna | Contra las bases del LIS y del PACS, alteración de resultados | R04, R06 *(a fondo en la Entrega 03)* |
+| Interceptación en redes inalámbricas | Externa | Escucha del tráfico en un Wi-Fi sin aislar o con clave compartida | R14 *(a fondo en la Entrega 04)* |
+
 ## 3.2 Perfiles de atacante
+
+Los siete perfiles que pide la guía, más dos propios del caso:
 
 | Perfil | Motivación | Capacidad | Cómo actuaría contra el HGFO | Riesgos |
 |---|---|---|---|---|
-| **Grupo de ransomware** (ciberdelincuencia organizada) | Dinero: los hospitales pagan porque no pueden detener la atención | Alta: kits de ataque, phishing masivo, compra de accesos | Correo con adjunto malicioso → cifrado de estaciones, servidores y respaldos → extorsión | R02, R03, R06, R09, R13 |
-| **Empleado curioso o descontento** (insider) | Curiosidad (ver la historia de un conocido), venganza o dinero | Media: ya tiene acceso legítimo | Usa su cuenta, o una compartida, para mirar, copiar o alterar datos | R01, R04, R07, R08, R10 |
-| **Oportunista o visitante** | Robar un equipo o usar la red gratis | Baja | Roba una laptop, conecta un equipo a un punto libre o entra al Wi-Fi | R14, R15, R16, R23 |
-| **Proveedor comprometido** | No es el atacante, sino el camino de entrada | Variable | Un atacante usa el acceso remoto del proveedor para llegar a la red biomédica | R20 |
-| **Hacktivista** | Notoriedad o protesta contra el Estado | Media | Robar y publicar datos o dejar sin servicio portales del MSP | R09, R19 |
-| **Amenaza no humana** | No aplica | No aplica | Corte eléctrico, calor o inundación en el cuarto de equipos | R05, R12, R17, R18 |
+| **Usuario interno negligente** | Ninguna: actúa por descuido o por prisa | Tiene acceso legítimo | Comparte su contraseña, deja la sesión abierta, cae en phishing o envía datos por mensajería personal | R08, R09, R11, R22 |
+| **Usuario interno malintencionado** | Curiosidad (ver la historia de un conocido), venganza o dinero | Media: ya tiene acceso legítimo | Usa su cuenta, o una compartida, para mirar, copiar o alterar datos | R01, R04, R07, R10 |
+| **Atacante externo** | Entrar a la red interna | Media | Aprovecha el Wi-Fi, un puerto libre o una regla mal configurada del firewall | R13, R14, R15 |
+| **Ciberdelincuente** (grupos de ransomware) | Dinero: los hospitales pagan porque no pueden detener la atención | Alta: kits de ataque, phishing masivo, compra de accesos | Correo con adjunto malicioso → cifrado de estaciones, servidores y respaldos → extorsión | R02, R03, R06, R09 |
+| **Bot automatizado** | Encontrar víctimas fáciles a gran escala | Alta, pero no dirigida | Escanea Internet buscando servicios expuestos o sin parches y prueba contraseñas comunes contra el correo o la VPN | R09, R13 |
+| **Competidor desleal** | Ventaja comercial | Baja | Poco aplicable a un hospital público: lo más cercano es un proveedor que busca información interna de compras o abusa de su acceso | R20 |
+| **Actor oportunista** | Robar un equipo o usar la red gratis | Baja | Roba una laptop, conecta un equipo a un punto libre o entra al Wi-Fi de invitados | R14, R15, R16, R23 |
+| **Hacktivista** *(propio del caso)* | Notoriedad o protesta contra el Estado | Media | Roba y publica datos o deja sin servicio portales del MSP | R09, R19 |
+| **Amenaza no humana** *(propia del caso)* | No aplica | No aplica | Corte eléctrico, calor o inundación en el cuarto de equipos | R05, R12, R17, R18 |
 
 ## 3.3 Criterios de valoración
 

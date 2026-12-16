@@ -1,6 +1,6 @@
 # Universidad Estatal Amazónica
 
-**Carrera:** _[nombre de la carrera]_
+**Carrera:** Ingeniería en Telecomunicaciones e Informática
 **Asignatura:** Seguridad Informática (UEA-L-UFPTI-015)
 **Guía de Prácticas #01:** Diseño, análisis y evaluación de un esquema integral de seguridad informática para sistemas web, bases de datos y redes LAN e inalámbricas en un entorno organizacional controlado
 
