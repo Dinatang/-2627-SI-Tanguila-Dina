@@ -2,7 +2,7 @@
 
 **Caso:** Hospital General Francisco de Orellana (HGFO)
 **Duración objetivo:** 10 minutos. El video final del semestre durará de 10 a 15 minutos.
-**Apoyo visual:** [presentacion-entrega-01.md](../presentacion/presentacion-entrega-01.md), con 31 diapositivas en el formato UEA. Cada diapositiva tiene también notas del orador.
+**Apoyo visual:** [presentacion-entrega-01.pptx](../presentacion/presentacion-entrega-01.pptx) (PowerPoint), con 31 diapositivas en el formato UEA. Cada diapositiva tiene también notas del orador.
 
 ## Recomendaciones para grabar
 
