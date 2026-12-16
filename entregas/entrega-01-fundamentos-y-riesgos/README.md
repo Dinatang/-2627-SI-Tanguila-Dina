@@ -41,6 +41,6 @@ Es el punto de partida: aquí se elige la organización que se usará en todo el
 - [x] Diagrama general del entorno tecnológico: [SVG](evidencias/diagramas/entorno-tecnologico.svg) · [editable draw.io](evidencias/diagramas/entorno-tecnologico.drawio)
 - [x] Sección 2: conceptos, estándares, medidas y tabla activo–amenaza–vulnerabilidad–impacto–control ([ver](evidencias/tabla-activo-amenaza-control.md))
 - [x] Sección 3: amenazas, perfiles de atacante, matriz de riesgos y priorización ([ver](evidencias/matriz-riesgos.md), [mapa de calor](evidencias/diagramas/mapa-calor-riesgos.svg))
-- [ ] Documento de avance
+- [x] Documento de avance: [informe-avance-entrega-01.md](documento/informe-avance-entrega-01.md)
 - [ ] Presentación
 - [ ] Guion y video
