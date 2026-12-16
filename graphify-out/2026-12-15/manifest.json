@@ -114,9 +114,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/informe-avance-entrega-01.md": {
-    "mtime": 1797382994.775535,
-    "seen": 1797382997.3321197,
-    "ast_hash": "de9b914b026c9cb98931ee6744852732",
+    "mtime": 1797384166.153898,
+    "seen": 1797384205.9169495,
+    "ast_hash": "bfe101ca191ee0580eeefda7f6ee391a",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/guion-video/guion-video-entrega-01.md": {
@@ -129,6 +129,12 @@
     "mtime": 1797383964.8719566,
     "seen": 1797384016.757914,
     "ast_hash": "e81aadc49708aca9b66f607112bee297",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/evidencias/sustento-cientifico.md": {
+    "mtime": 1797384188.168519,
+    "seen": 1797384205.9169495,
+    "ast_hash": "8da761258815d98dec3f9fb725003b85",
     "semantic_hash": ""
   }
 }

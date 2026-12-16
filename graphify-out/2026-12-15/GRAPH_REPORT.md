@@ -1,17 +1,17 @@
 # Graph Report - -2627-SI-Tanguila-Dina  (2026-12-15)
 
 ## Corpus Check
-- 19 files · ~25,948 words
+- 20 files · ~28,007 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 19 file(s) not represented in the graph (top: (none) 18, .drawio 1)
 
 ## Summary
-- 186 nodes · 238 edges · 12 communities
+- 192 nodes · 245 edges · 13 communities
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.9)
 - Token cost: 103,985 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4dfa0f89`
+- Built from commit: `03058978`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -28,6 +28,7 @@
 - Universidad Estatal Amazónica
 - Sección 3. Gestión del riesgo, amenazas y vulnerabilidades
 - Esquema integral de seguridad informática
+- Sección 2. Fundamentos, modelos y estándares aplicados al HGFO
 
 ## God Nodes (most connected - your core abstractions)
 1. `Guion` - 17 edges
@@ -50,8 +51,8 @@
   entregas/entrega-04-redes-y-propuesta-final/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
 - `Entrega 01: Fundamentos, entorno organizacional y gestión de riesgos` --references--> `Formato UEA del informe (Introducción, Desarrollo, Resultados, Conclusiones, Bibliografía APA 7, Anexos)`  [EXTRACTED]
   entregas/entrega-01-fundamentos-y-riesgos/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
-- `Hoja de ruta: 4 entregas incrementales` --semantically_similar_to--> `Metodología incremental de entregas`  [INFERRED] [semantically similar]
-  README.md → entregas/README.md
+- `Entrega 04: Redes LAN/Wi-Fi, tráfico, propuesta integral y cierre` --references--> `Simuladores de red (Cisco Packet Tracer, GNS3, EVE-NG)`  [EXTRACTED]
+  entregas/entrega-04-redes-y-propuesta-final/README.md → guia/Guia_Practicas_01_Seguridad_Informatica.pdf
 
 ## Import Cycles
 - None detected.
@@ -61,7 +62,7 @@
 - **Estándares y modelos de seguridad (ISO 27001/27002, NIST CSF)** — guia_guia_practicas_01_seguridad_informatica_iso_iec_27001, guia_guia_practicas_01_seguridad_informatica_iso_iec_27002, guia_guia_practicas_01_seguridad_informatica_nist_csf, guia_guia_practicas_01_seguridad_informatica_act2_fundamentos_estandares [EXTRACTED 1.00]
 - **Flujo de configuración base asistido por agente IA (3 prompts)** — guia_instrucciones_base_estudiantes_prompt_1_analizar_guia, guia_instrucciones_base_estudiantes_prompt_2_estructura_entregas, guia_instrucciones_base_estudiantes_prompt_3_graphify, guia_instrucciones_base_estudiantes_guia_paso_a_paso [EXTRACTED 1.00]
 
-## Communities (12 total, 0 thin omitted)
+## Communities (13 total, 0 thin omitted)
 
 ### Community 0 - "Fundamentos, estándares y riesgos"
 Cohesion: 0.24
@@ -88,8 +89,8 @@ Cohesion: 0.21
 Nodes (5): ruta(), svg(), mapa_svg(), markdown(), nivel()
 
 ### Community 6 - "informe-avance-entrega-01.md"
-Cohesion: 0.17
-Nodes (9): Numeral 2: personal por puesto, Numeral 8: contratación pública del hospital, Resumen LOTAIP del Hospital General Francisco de Orellana (10/2026), 2.1 Conceptos de seguridad aplicados al caso, 2.2 Relación con estándares y normativa, 2.3 Medidas de seguridad físicas y lógicas, 2.4 Tabla activo–amenaza–vulnerabilidad–impacto–control, Cobertura de la tabla (+1 more)
+Cohesion: 0.18
+Nodes (8): Numeral 2: personal por puesto, Numeral 8: contratación pública del hospital, Resumen LOTAIP del Hospital General Francisco de Orellana (10/2026), Anexo H. Sustento científico de los riesgos y controles, Estudios usados, Limitaciones de la evidencia, Relación con los controles propuestos, Relación con los riesgos
 
 ### Community 7 - "levantamiento_lotaip.py"
 Cohesion: 0.23
@@ -111,15 +112,19 @@ Nodes (8): 3.1 Amenazas internas y externas, 3.2 Perfiles de atacante, 3.3 Crite
 Cohesion: 0.11
 Nodes (17): Agenda, Antes y después de los controles, Conceptos de seguridad aplicados al hospital, Conclusiones, Diagrama del entorno tecnológico, El caso: Hospital General Francisco de Orellana, Entrega 01: Fundamentos, entorno organizacional y gestión de riesgos, Esquema integral de seguridad informática (+9 more)
 
+### Community 12 - "Sección 2. Fundamentos, modelos y estándares aplicados al HGFO"
+Cohesion: 0.33
+Nodes (6): 2.1 Conceptos de seguridad aplicados al caso, 2.2 Relación con estándares y normativa, 2.3 Medidas de seguridad físicas y lógicas, 2.4 Tabla activo–amenaza–vulnerabilidad–impacto–control, Cobertura de la tabla, Sección 2. Fundamentos, modelos y estándares aplicados al HGFO
+
 ## Knowledge Gaps
-- **10 isolated node(s):** `ISO/IEC 27001`, `ISO/IEC 27002`, `Marco de Ciberseguridad NIST (CSF)`, `Plan básico de respuesta ante incidentes`, `Universidad Estatal Amazónica (UEA)` (+5 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 99 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **10 isolated node(s):** `ISO/IEC 27001`, `ISO/IEC 27002`, `Marco de Ciberseguridad NIST (CSF)`, `Plan básico de respuesta ante incidentes`, `Controles LAN (VLAN, ACL, port security, hardening)` (+5 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 103 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Universidad Estatal Amazónica` connect `Universidad Estatal Amazónica` to `informe-avance-entrega-01.md`?**
-  _High betweenness centrality (0.095) - this node is a cross-community bridge._
+  _High betweenness centrality (0.096) - this node is a cross-community bridge._
 - **What connects `ISO/IEC 27001`, `ISO/IEC 27002`, `Marco de Ciberseguridad NIST (CSF)` to the rest of the system?**
   _10 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Metodología incremental de entregas` be split into smaller, more focused modules?**
