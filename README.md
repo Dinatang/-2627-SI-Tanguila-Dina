@@ -8,10 +8,10 @@ El proyecto se desarrolla en **cuatro entregas parciales e incrementales**. Cada
 
 | Aspecto | Estado |
 |---------|--------|
-| Organización del caso de estudio | ⏳ **Aún no definida** (real o ficticia) |
+| Organización del caso de estudio | ✅ **Hospital General Francisco de Orellana** (MSP, El Coca). Datos reales de fuentes públicas; lo no público se proyecta |
 | Modalidad | ⏳ Por definir: individual o grupo (máx. 3) |
 | Estructura base del repositorio | ✅ Lista |
-| Entrega 01 · Fundamentos y riesgos | ⏳ No iniciada |
+| Entrega 01 · Fundamentos y riesgos | 🔄 En curso: levantamiento e inventario de activos listos |
 | Entrega 02 · Seguridad web | ⏳ No iniciada |
 | Entrega 03 · Seguridad en bases de datos | ⏳ No iniciada |
 | Entrega 04 · Redes y propuesta final | ⏳ No iniciada |
@@ -118,6 +118,6 @@ La guía solo fija la entrega final (semana 16). Para avanzar de forma ordenada,
 ### Decisiones pendientes antes de empezar
 
 - [ ] ¿Trabajo individual o en grupo (máximo 3)?
-- [ ] Organización elegida (nombre ficticio, sector, tamaño).
+- [x] Organización elegida: Hospital General Francisco de Orellana (sector salud público, 326 servidores, 59 camas).
 - [ ] Herramientas concretas: laboratorio web (Juice Shop o DVWA), motor de BD, simulador de red.
 - [ ] Confirmar con el docente si hay fechas o entregables intermedios oficiales.
