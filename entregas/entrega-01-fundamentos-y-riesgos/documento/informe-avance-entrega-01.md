@@ -33,9 +33,15 @@ La **gestión del riesgo** combina dos factores: la probabilidad de que una amen
 
 ### 1.2 Antecedentes
 
-El sector salud es uno de los más atacados. La Agencia de la Unión Europea para la Ciberseguridad identificó el ransomware como la principal amenaza para hospitales y servicios de salud, por encima de las fugas de datos y de los ataques a la cadena de suministro (European Union Agency for Cybersecurity [ENISA], 2023). El informe de Verizon (2024) también señala que en el sector salud muchas brechas se originan en el propio personal, ya sea por errores o por mal uso de privilegios. La guía del Departamento de Salud de los Estados Unidos sobre buenas prácticas de ciberseguridad para el sector salud coincide en que el phishing, el ransomware y la pérdida de equipos son las amenazas más frecuentes (Health Sector Coordinating Council & U.S. Department of Health and Human Services [HHS], 2023).
+El sector salud es uno de los más atacados. La Agencia de la Unión Europea para la Ciberseguridad identificó el ransomware como la principal amenaza para hospitales y servicios de salud, por encima de las fugas de datos y de los ataques a la cadena de suministro (European Union Agency for Cybersecurity [ENISA], 2023). Una revisión de incidentes en hospitales entre 2016 y 2021, desde WannaCry hasta el ataque al servicio de salud irlandés, concluyó que la mayoría se explican por ransomware que entra mediante phishing y por sistemas antiguos sin parches. Sus consecuencias incluyeron cirugías canceladas, emergencias derivadas a otros centros y riesgos en la medicación durante la caída de los sistemas (Kumar et al., 2026). En América Latina y el Caribe, el ransomware, las credenciales comprometidas, el phishing y las brechas de terceros también encabezan las preocupaciones del sector salud entre 2022 y 2026 (Otzoy Garcia y Artiga, 2026).
+
+El factor humano pesa tanto como el técnico. Al analizar las brechas en salud reportadas en Estados Unidos entre 2015 y 2020, Yeo y Banfield (2022) encontraron que la mayoría de los registros comprometidos se debió a fallas humanas. Las amenazas internas no intencionales afectaron, en promedio, más del doble de registros que los ataques externos, y el phishing fue la causa que más historias clínicas expuso. El informe de Verizon (2024) coincide en que muchas brechas del sector salud se originan en el propio personal, por errores o por mal uso de privilegios. En centros de salud de España, el 97,6 % de los profesionales encuestados se autenticaba solo con contraseña y más del 40 % usaba correo personal o mensajería para compartir datos sensibles (Herrera Montano et al., 2025). La guía del sector salud estadounidense también señala el phishing, el ransomware y la pérdida de equipos como las amenazas más frecuentes (Health Sector Coordinating Council & U.S. Department of Health and Human Services [HHS], 2023).
+
+Una revisión sistemática de la investigación sobre seguridad en hospitales, que la contrastó con el Anexo A de ISO 27001 y con el núcleo de NIST, mostró que la mayoría de los estudios se concentran en la función **Proteger**. Las políticas, el cumplimiento y la gestión quedan menos atendidos (Ahouanmenou et al., 2022). Por eso este trabajo cubre también los aspectos organizacionales y de personal.
 
 En Ecuador, la **Ley Orgánica de Protección de Datos Personales** trata los datos de salud como categoría especial. Exige medidas de seguridad adecuadas y la notificación de las vulneraciones (Asamblea Nacional del Ecuador, 2021). Las entidades públicas, entre ellas los hospitales del Ministerio de Salud Pública (MSP), deben además aplicar el **Esquema Gubernamental de Seguridad de la Información (EGSI)**, basado en ISO/IEC 27001 (Ministerio de Telecomunicaciones y de la Sociedad de la Información [MINTEL], 2024).
+
+Sin embargo, los estudios en Ecuador muestran una brecha entre la norma y la práctica. En las instituciones públicas, las políticas de seguridad se aplican poco, por falta de recursos, de capacitación y de cultura organizacional (Ávila-Coello, 2024). En el sector salud, los problemas más frecuentes con las historias clínicas digitales son el mal uso de usuarios y contraseñas, la falta de capacitación, el incumplimiento de la normativa y la pérdida de dispositivos (Ortega y Martínez, 2024). En un hospital público ecuatoriano, ningún componente de la gestión de la privacidad alcanzó el 50 % de aprobación entre 300 usuarios, y la gestión de accesos fue el factor que más pesó (Valdospin Sánchez et al., 2024). Salazar-Lazo y Ávila-Correa (2024) proponen usar estándares como ISO/IEC 27001 para que los sistemas sanitarios cumplan la LOPDP.
 
 ### 1.3 Justificación
 
@@ -93,6 +99,8 @@ Se siguieron las reglas éticas de la guía:
 
 **Fase 4: gestión del riesgo (Actividad 3).** Se identificaron amenazas internas y externas y perfiles de atacante. Cada riesgo se valoró en una escala de 1 a 5 de probabilidad y de impacto. Se calcularon el riesgo inherente y el residual y se priorizó el tratamiento (Anexo E).
 
+El procedimiento sigue el de estudios recientes en hospitales. Emmanuel et al. (2024) inventariaron los activos de un hospital, los cruzaron con amenazas y vulnerabilidades, valoraron el riesgo en una matriz y asignaron tratamientos con NIST e ISO 27001 como referencia. Alfitrah y Leegowo (2026) evaluaron hospitales públicos regionales con ISO/IEC 27001:2022 y una matriz de probabilidad e impacto. Encontraron riesgos altos en la gestión de accesos, por cuentas compartidas; en las políticas; en la capacitación, y en los respaldos. Son los mismos ámbitos que aparecen como críticos en este caso.
+
 ---
 
 ## 3. Resultados
@@ -149,7 +157,13 @@ Los conceptos de seguridad se aplicaron a situaciones concretas del hospital. Po
 
 Se construyó una tabla de **23 combinaciones** de activo, amenaza, vulnerabilidad, impacto y control. Cubre todos los activos de criticidad alta, y sus controles incluyen las seis funciones de NIST CSF 2.0. Predominan los controles de la función **Proteger**. **Detectar** y **Recuperar** son las más débiles y se reforzarán en las siguientes entregas.
 
-Un hallazgo surge de la propia transparencia: el directorio que exige la LOTAIP publica los correos institucionales de los 326 servidores. Es información que la ley obliga a publicar, pero un atacante puede usarla para preparar campañas de phishing dirigido. Por eso la autenticación multifactor y la capacitación son controles prioritarios.
+Un hallazgo surge de la propia transparencia: el directorio que exige la LOTAIP publica los correos institucionales de los 326 servidores. Es información que la ley obliga a publicar, pero un atacante puede usarla para preparar campañas de phishing dirigido. La evidencia muestra que ese riesgo es real:
+
+- En un hospital italiano con más de 6000 trabajadores, el 64 % no abrió un correo de phishing genérico, pero solo el 38 % se resistió a uno personalizado (Rizzoni et al., 2022). Los datos públicos facilitan justamente esa personalización.
+- En una simulación con personal de salud de Ghana, el 61 % fue susceptible. La carga de trabajo y las urgencias redujeron la atención a la seguridad, un factor muy presente en un servicio de emergencia de 24 horas (Yeng et al., 2022).
+- Los módulos anuales obligatorios no han demostrado reducir el phishing. Las simulaciones repetidas con retroalimentación sí parecen más eficaces (Kumar et al., 2026).
+
+Por eso se proponen como controles prioritarios la autenticación multifactor y simulacros periódicos de phishing, en lugar de una sola charla anual.
 
 ### 3.5 Matriz de riesgos y priorización
 
@@ -181,7 +195,7 @@ Se valoraron 23 riesgos en una escala de 1 a 5 de probabilidad y de impacto.
 | 9 | R06 Malware en equipos biomédicos y PACS | 15 Crítico | Mitigar: VLAN biomédica aislada |
 | 10 | R10 Abuso de la cuenta de administrador | 15 Crítico | Mitigar: cuentas nominales con MFA, registro |
 
-La matriz completa, con los 23 riesgos, la justificación de las prioridades y los perfiles de atacante, está en el Anexo E.
+La matriz completa, con los 23 riesgos, la justificación de las prioridades y los perfiles de atacante, está en el Anexo E. En el Anexo H se muestra qué estudios respaldan cada riesgo prioritario.
 
 ---
 
@@ -189,26 +203,38 @@ La matriz completa, con los 23 riesgos, la justificación de las prioridades y l
 
 1. **Sobre la caracterización y el inventario.** Se caracterizó el hospital con información pública y se identificaron 52 activos. El 54 % tiene criticidad alta. Los más valiosos son los datos de salud, por el daño que causa su divulgación o alteración y por las exigencias de la LOPDP. El hospital depende mucho de plataformas del MSP que no controla, lo que convierte sus cuentas de acceso y sus equipos en el punto que debe proteger.
 2. **Sobre fundamentos y estándares.** ISO/IEC 27002:2022 y NIST CSF 2.0 permitieron proponer un control concreto para cada amenaza y comprobar que los controles cubren las seis funciones del marco. Las funciones de detección y recuperación son las más débiles, por lo que el monitoreo y la respuesta a incidentes deben reforzarse en las siguientes entregas.
-3. **Sobre la gestión del riesgo.** El análisis encontró 12 riesgos críticos. Los de mayor nivel son el ransomware y el phishing dirigido, favorecido este último por la publicación obligatoria de correos institucionales. Con los controles propuestos ningún riesgo queda crítico ni alto. Las medidas que reducen varios riesgos a la vez son las más eficientes: autenticación multifactor, capacitación, segmentación de la red, respaldos probados y fortalecimiento del equipo TIC.
+3. **Sobre la gestión del riesgo.** El análisis encontró 12 riesgos críticos. Los de mayor nivel son el ransomware y el phishing dirigido, favorecido este último por la publicación obligatoria de correos institucionales. Coinciden con lo que reporta la literatura sobre hospitales (ENISA, 2023; Kumar et al., 2026; Yeo y Banfield, 2022). Con los controles propuestos ningún riesgo queda crítico ni alto. Las medidas que reducen varios riesgos a la vez son las más eficientes: autenticación multifactor, capacitación, segmentación de la red, respaldos probados y fortalecimiento del equipo TIC.
 4. **Sobre el equipo TIC.** Que solo haya dos personas de TIC para un hospital de 24 horas, un dato real, es una debilidad organizacional que agrava todos los demás riesgos. Ningún control técnico compensa la falta de personas que lo operen.
 
 ---
 
 ## 5. Bibliografía
 
+Ahouanmenou, S., Van Looy, A., & Poels, G. (2022). Information security and privacy in hospitals: A literature mapping and review of research gaps. *Informatics for Health and Social Care*. https://doi.org/10.1080/17538157.2022.2049274
+
+Alfitrah, D. A., & Leegowo, N. (2026). Risk assessment of healthcare information systems in Indonesian regional government hospitals using ISO 27001:2022. *Journal of Computer Science*, 778–786. https://doi.org/10.3844/jcssp.2026.778.786
+
 Asamblea Nacional del Ecuador. (2021). *Ley Orgánica de Protección de Datos Personales*. Registro Oficial Suplemento 459, 26 de mayo de 2021.
 
 Asamblea Nacional del Ecuador. (2023). *Ley Orgánica de Transparencia y Acceso a la Información Pública*. Registro Oficial Suplemento 245, 7 de febrero de 2023.
 
+Ávila-Coello, A. A. (2024). Seguridad de la información en instituciones públicas: Desafíos y buenas prácticas en el contexto ecuatoriano. *Journal of Economic and Social Science Research*, *4*(2). https://doi.org/10.55813/gaea/jessr/v4/n2/96
+
 Defensoría del Pueblo del Ecuador. (2026). *Portal Nacional de Transparencia: Ministerio de Salud Pública*. https://transparencia.dpe.gob.ec/entidades/31
+
+Emmanuel, S. S., Dusserre, G., Bestak, R., & Nasir, B. A. (2024). Healthcare cyber infrastructure risk assessment: A use-case approach. *Advances in Multidisciplinary and Scientific Research Journal* (Proceedings of the Cyber Secure Nigeria Conference), 97–120. https://doi.org/10.22624/AIMS/CSEAN-SMART2024P10
 
 European Union Agency for Cybersecurity. (2023). *ENISA threat landscape: Health sector*. https://www.enisa.europa.eu/publications/health-threat-landscape
 
 Health Sector Coordinating Council & U.S. Department of Health and Human Services. (2023). *Health industry cybersecurity practices: Managing threats and protecting patients* (2023 ed.). https://405d.hhs.gov/
 
+Herrera Montano, I., Góngora Alonso, S., Garcia, S., García Aranda, J. J., Rodrigues, J. J. P. C., & de la Torre Díez, I. (2025). Security practices and insider threats in Spanish healthcare centers: A survey-based risk assessment. *International Journal of Medical Informatics*, Article 106107. https://doi.org/10.1016/j.ijmedinf.2025.106107
+
 International Organization for Standardization. (2022a). *Information security, cybersecurity and privacy protection — Information security management systems — Requirements* (ISO/IEC 27001:2022).
 
 International Organization for Standardization. (2022b). *Information security, cybersecurity and privacy protection — Information security controls* (ISO/IEC 27002:2022).
+
+Kumar, G., Gera, S., & Jitender. (2026). From attack to recovery: An integrated cyber resilience framework for healthcare institutions. *IRE Journals*, *10*(3). https://doi.org/10.64388/irev10i3-1723336
 
 Ministerio de Salud Pública del Ecuador. (2026). *Hospital General Francisco de Orellana*. https://www.salud.gob.ec/hospital-general-francisco-de-orellana/
 
@@ -216,7 +242,21 @@ Ministerio de Telecomunicaciones y de la Sociedad de la Información. (2024). *E
 
 National Institute of Standards and Technology. (2024). *The NIST Cybersecurity Framework (CSF) 2.0* (NIST CSWP 29). https://doi.org/10.6028/NIST.CSWP.29
 
+Ortega, F., & Martínez, J. A. (2024). Confidencialidad en las historias clínicas digitales, análisis de la ley orgánica de protección de datos personales, Ecuador. *Resistances. Journal of the Philosophy of History*, *5*(10). https://doi.org/10.46652/resistances.v5i10.179
+
+Otzoy Garcia, D. R., & Artiga, C. (2026). *Cybersecurity landscape of the health sector in Latin America and the Caribbean, 2022–2026: Incidents, emerging threats, and institutional priorities toward 2028* [Informe técnico]. Zenodo. https://doi.org/10.5281/zenodo.21708980
+
+Rizzoni, F., Magalini, S., Casaroli, A., Mari, P., Dixon, M., & Coventry, L. (2022). Phishing simulation exercise in a large hospital: A case study. *Digital Health*, *8*. https://doi.org/10.1177/20552076221081716
+
+Salazar-Lazo, C., & Ávila-Correa, B. (2024). Estándares de ciberseguridad aplicables a los sistemas informáticos sanitarios para proteger los datos personales. *593 Digital Publisher CEIT*. https://doi.org/10.33386/593dp.2024.1.2156
+
+Valdospin Sánchez, S. P., Soto Galarza, I. A., & Prieto, E. (2024). Modelos de gestión en privacidad de datos de salud pública. *Revista Scientific*, *9*(34), 41–62. https://doi.org/10.29394/scientific.issn.2542-2987.2024.9.34.2.41-62
+
 Verizon. (2024). *2024 Data breach investigations report*. https://www.verizon.com/business/resources/reports/dbir/
+
+Yeng, P. K., Fauzi, M. A., Yang, B., & Nimbe, P. (2022). Investigation into phishing risk behaviour among healthcare staff. *Information*, *13*(8), 392. https://doi.org/10.3390/info13080392
+
+Yeo, L. H., & Banfield, J. (2022). Human factors in electronic health records cybersecurity breach: An exploratory analysis. *Perspectives in Health Information Management*, *19*(Spring), 1i.
 
 ---
 
@@ -231,3 +271,4 @@ Verizon. (2024). *2024 Data breach investigations report*. https://www.verizon.c
 | E | Amenazas, perfiles de atacante, matriz de riesgos y priorización | [matriz-riesgos.md](../evidencias/matriz-riesgos.md) |
 | F | Scripts de levantamiento, diagrama y matriz | [scripts/](../evidencias/scripts/) |
 | G | Enlace al video de la entrega | _[pendiente: enlace con acceso habilitado]_ |
+| H | Sustento científico de los riesgos y controles | [sustento-cientifico.md](../evidencias/sustento-cientifico.md) |
