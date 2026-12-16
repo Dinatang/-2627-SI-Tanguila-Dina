@@ -12,9 +12,9 @@
     "semantic_hash": "f639f8b6f3b46598d87b8bdae4c768b3"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797384013.3841312,
-    "seen": 1797384016.757914,
-    "ast_hash": "9e4cda08bdadda62469f57d16e515dad",
+    "mtime": 1797385570.2729685,
+    "seen": 1797385573.6911337,
+    "ast_hash": "28beb2b962103b18d97491a213178bad",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -96,39 +96,39 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/scripts/matriz_riesgos.py": {
-    "mtime": 1797382854.7367413,
-    "seen": 1797382867.0872507,
-    "ast_hash": "4f7c6b9f6646785bf950bf406817c02d",
+    "mtime": 1797385357.6960504,
+    "seen": 1797385573.6911337,
+    "ast_hash": "23e7ebd98dd8101f96b6ae93b3977c36",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/matriz-riesgos.md": {
-    "mtime": 1797382855.0953166,
-    "seen": 1797382867.0872507,
-    "ast_hash": "6bb0fe48334da7d98dd7a406048c15db",
+    "mtime": 1797385358.874856,
+    "seen": 1797385573.6911337,
+    "ast_hash": "aaf52d5f00d98b5f4915e9effc20a08f",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/diagramas/mapa-calor-riesgos.svg": {
-    "mtime": 1797382855.0943184,
-    "seen": 1797382867.0872507,
+    "mtime": 1797385358.873244,
+    "seen": 1797385573.6911337,
     "ast_hash": "db5fc86c2382998c74e288c260e5d461",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/documento/informe-avance-entrega-01.md": {
-    "mtime": 1797384166.153898,
-    "seen": 1797384205.9169495,
-    "ast_hash": "bfe101ca191ee0580eeefda7f6ee391a",
+    "mtime": 1797385357.7618093,
+    "seen": 1797385573.6911337,
+    "ast_hash": "c70eaf8894afbf2a8d06c7b17c57dcb2",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/guion-video/guion-video-entrega-01.md": {
-    "mtime": 1797384005.7344882,
-    "seen": 1797384016.757914,
-    "ast_hash": "6abf63229cc67f0b05366f9a39757f70",
+    "mtime": 1797385509.3028667,
+    "seen": 1797385573.6911337,
+    "ast_hash": "64be8d09708e8846b36403af16c40c75",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/presentacion-entrega-01.md": {
-    "mtime": 1797383964.8719566,
-    "seen": 1797384016.757914,
-    "ast_hash": "e81aadc49708aca9b66f607112bee297",
+    "mtime": 1797385469.1006854,
+    "seen": 1797385573.6911337,
+    "ast_hash": "85df9dd3dc12e52397555d70afaec11b",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/evidencias/sustento-cientifico.md": {

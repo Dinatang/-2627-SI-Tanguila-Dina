@@ -12,9 +12,9 @@
     "semantic_hash": "f639f8b6f3b46598d87b8bdae4c768b3"
   },
   "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
-    "mtime": 1797385570.2729685,
-    "seen": 1797385573.6911337,
-    "ast_hash": "28beb2b962103b18d97491a213178bad",
+    "mtime": 1797387046.0781226,
+    "seen": 1797387049.603904,
+    "ast_hash": "0849ef5f9fb55307f29a323123e94ae2",
     "semantic_hash": ""
   },
   "entregas/entrega-02-seguridad-web/README.md": {
@@ -120,9 +120,9 @@
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/guion-video/guion-video-entrega-01.md": {
-    "mtime": 1797385509.3028667,
-    "seen": 1797385573.6911337,
-    "ast_hash": "64be8d09708e8846b36403af16c40c75",
+    "mtime": 1797387046.0807827,
+    "seen": 1797387049.603904,
+    "ast_hash": "ddd345235af9c9dae35b277eb6c7739b",
     "semantic_hash": ""
   },
   "entregas/entrega-01-fundamentos-y-riesgos/presentacion/presentacion-entrega-01.md": {
@@ -135,6 +135,12 @@
     "mtime": 1797384188.168519,
     "seen": 1797384205.9169495,
     "ast_hash": "8da761258815d98dec3f9fb725003b85",
+    "semantic_hash": ""
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/presentacion/generar-presentacion.js": {
+    "mtime": 1797386709.6238482,
+    "seen": 1797387049.603904,
+    "ast_hash": "98cd74657b8ff6277f14a2eb6f9ca9c7",
     "semantic_hash": ""
   }
 }

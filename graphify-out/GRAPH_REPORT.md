@@ -1,17 +1,18 @@
 # Graph Report - -2627-SI-Tanguila-Dina  (2026-12-15)
 
 ## Corpus Check
-- 20 files · ~32,014 words
+- 21 files · ~40,542 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 19 file(s) not represented in the graph (top: (none) 18, .drawio 1)
+- Unclassified: 20 file(s) not represented in the graph (top: (none) 18, .drawio 1, .pptx 1)
+- WARNING: 20 of 44 files seen (45%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 205 nodes · 258 edges · 13 communities
+- 226 nodes · 281 edges · 14 communities
 - Extraction: 96% EXTRACTED · 4% INFERRED · 0% AMBIGUOUS · INFERRED: 10 edges (avg confidence: 0.9)
 - Token cost: 103,985 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `fcb97b6c`
+- Built from commit: `592afb4f`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -29,18 +30,19 @@
 - Sección 3. Gestión del riesgo, amenazas y vulnerabilidades
 - presentacion-entrega-01.md
 - 1. Introducción
+- generar-presentacion.js
 
 ## God Nodes (most connected - your core abstractions)
 1. `Inventario y clasificación de activos: Hospital General Francisco de Orellana` - 12 edges
 2. `Entrega 04: Redes LAN/Wi-Fi, tráfico, propuesta integral y cierre` - 11 edges
 3. `Entrega 01: Fundamentos, entorno organizacional y gestión de riesgos` - 10 edges
-4. `Universidad Estatal Amazónica` - 9 edges
-5. `Guion` - 9 edges
+4. `Guion` - 9 edges
+5. `Universidad Estatal Amazónica` - 9 edges
 6. `Guía de Prácticas #01: Esquema integral de seguridad informática` - 8 edges
 7. `Metodología incremental de entregas` - 8 edges
 8. `Entrega 03: Seguridad en bases de datos` - 8 edges
-9. `Entrega 02: Seguridad para sistemas web` - 7 edges
-10. `3. Resultados` - 6 edges
+9. `main()` - 7 edges
+10. `Entrega 02: Seguridad para sistemas web` - 7 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Entrega 01: Fundamentos, entorno organizacional y gestión de riesgos` --implements--> `Actividad 1: Caracterización del entorno organizacional y activos`  [EXTRACTED]
@@ -62,7 +64,7 @@
 - **Estándares y modelos de seguridad (ISO 27001/27002, NIST CSF)** — guia_guia_practicas_01_seguridad_informatica_iso_iec_27001, guia_guia_practicas_01_seguridad_informatica_iso_iec_27002, guia_guia_practicas_01_seguridad_informatica_nist_csf, guia_guia_practicas_01_seguridad_informatica_act2_fundamentos_estandares [EXTRACTED 1.00]
 - **Flujo de configuración base asistido por agente IA (3 prompts)** — guia_instrucciones_base_estudiantes_prompt_1_analizar_guia, guia_instrucciones_base_estudiantes_prompt_2_estructura_entregas, guia_instrucciones_base_estudiantes_prompt_3_graphify, guia_instrucciones_base_estudiantes_guia_paso_a_paso [EXTRACTED 1.00]
 
-## Communities (13 total, 0 thin omitted)
+## Communities (14 total, 0 thin omitted)
 
 ### Community 0 - "Fundamentos, estándares y riesgos"
 Cohesion: 0.24
@@ -116,24 +118,28 @@ Nodes (28): 1.1–1.2 · Un hospital de 24 horas con solo dos personas en TIC, 1
 Cohesion: 0.22
 Nodes (9): 1. Introducción, En Ecuador hay normas, pero falta llevarlas a la práctica, Justificación y objetivos, La seguridad protege tres propiedades y se gestiona por riesgos, Lo que muestran los estudios ecuatorianos, Los hospitales son blanco frecuente, y el factor humano pesa tanto como el técnico, Objetivo general, Objetivos específicos (+1 more)
 
+### Community 13 - "generar-presentacion.js"
+Cohesion: 0.11
+Nodes (11): fa, iconPng(), main(), circleIcon(), path, pptxgen, React, ReactDOMServer (+3 more)
+
 ## Knowledge Gaps
 - **10 isolated node(s):** `ISO/IEC 27001`, `ISO/IEC 27002`, `Marco de Ciberseguridad NIST (CSF)`, `Plan básico de respuesta ante incidentes`, `Controles LAN (VLAN, ACL, port security, hardening)` (+5 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 106 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 122 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Universidad Estatal Amazónica` connect `Universidad Estatal Amazónica` to `informe-avance-entrega-01.md`?**
-  _High betweenness centrality (0.085) - this node is a cross-community bridge._
+  _High betweenness centrality (0.070) - this node is a cross-community bridge._
 - **What connects `ISO/IEC 27001`, `ISO/IEC 27002`, `Marco de Ciberseguridad NIST (CSF)` to the rest of the system?**
   _10 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Metodología incremental de entregas` be split into smaller, more focused modules?**
   _Cohesion score 0.09885057471264368 - nodes in this community are weakly interconnected._
 - **Why does `Inventario y clasificación de activos: Hospital General Francisco de Orellana` connect `Inventario y clasificación de activos: Hospital General Francisco de Orellana` to `informe-avance-entrega-01.md`?**
-  _High betweenness centrality (0.054) - this node is a cross-community bridge._
+  _High betweenness centrality (0.044) - this node is a cross-community bridge._
 - **Should `informe-avance-entrega-01.md` be split into smaller, more focused modules?**
   _Cohesion score 0.11904761904761904 - nodes in this community are weakly interconnected._
 - **Why does `Sección 3. Gestión del riesgo, amenazas y vulnerabilidades` connect `Sección 3. Gestión del riesgo, amenazas y vulnerabilidades` to `informe-avance-entrega-01.md`?**
-  _High betweenness centrality (0.037) - this node is a cross-community bridge._
+  _High betweenness centrality (0.030) - this node is a cross-community bridge._
 - **Should `Universidad Estatal Amazónica` be split into smaller, more focused modules?**
   _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
