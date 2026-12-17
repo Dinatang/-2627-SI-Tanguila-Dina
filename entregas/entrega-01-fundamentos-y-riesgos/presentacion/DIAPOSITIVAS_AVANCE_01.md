@@ -7,26 +7,32 @@ title: Entrega 01 – Hospital General Francisco de Orellana
 header: "Universidad Estatal Amazónica · Seguridad Informática · Entrega 01"
 footer: "🟢 público verificado · 🟣 generado · 🟢🟣 mixto · ⚪ juicio del analista"
 style: |
-  :root { --teal: #4f9a96; --oscuro: #263238; --rojo: #c0392b; --ambar: #e67e22; }
-  section { font-family: "Segoe UI", Arial, sans-serif; font-size: 23px; color: var(--oscuro); padding: 56px 64px 50px; background: #fff; }
-  header { color: #8a9aa6; font-size: 14px; top: 18px; }
-  footer { color: #8a9aa6; font-size: 13px; }
-  section::after { color: var(--teal); font-weight: bold; font-size: 16px; }
-  h1 { color: var(--teal); font-size: 42px; margin-bottom: 8px; }
-  h2 { color: var(--oscuro); font-size: 30px; margin: 0 0 16px; padding-left: 14px; border-left: 8px solid var(--teal); }
-  h3 { color: var(--teal); font-size: 22px; margin: 8px 0 4px; }
+  :root { --terra: #a0461f; --ambar: #d9822b; --marron: #3b2a22; --arena: #f6ddbf; --crema: #fdf6ec; --rojo: #b23a1d; }
+  section { font-family: "Segoe UI", Arial, sans-serif; font-size: 23px; color: var(--marron); padding: 56px 64px 50px; background: linear-gradient(180deg, #fffaf3 0%, #fdf1e2 100%); }
+  header { color: #9a7b66; font-size: 14px; top: 18px; }
+  footer { color: #9a7b66; font-size: 13px; }
+  section::after { color: var(--terra); font-weight: bold; font-size: 16px; }
+  h1 { color: var(--terra); font-family: Georgia, serif; font-size: 42px; margin-bottom: 8px; }
+  h2 { color: var(--marron); font-family: Georgia, serif; font-size: 30px; margin: 0 0 16px; padding-left: 14px; border-left: 8px solid var(--ambar); }
+  h3 { color: var(--terra); font-size: 22px; margin: 8px 0 4px; }
+  strong { color: var(--terra); }
   table { font-size: 18px; border-collapse: collapse; margin: 0 auto; }
-  th { background: var(--teal); color: #fff; padding: 6px 10px; }
-  td { padding: 5px 10px; border-bottom: 1px solid #dfe6ea; }
-  blockquote { border: none; color: #6b7b86; font-size: 15px; margin-top: 12px; padding: 0; }
+  th { background: var(--terra); color: #fff; padding: 6px 10px; }
+  td { padding: 5px 10px; border-bottom: 1px solid #e6cdb4; background: #fffdf9; }
+  tr:nth-child(even) td { background: var(--crema); }
+  blockquote { border: none; color: #8a6a55; font-size: 15px; margin-top: 12px; padding: 0; }
+  code { background: var(--arena); color: var(--marron); }
   img:not(.emoji) { display: block; margin: 0 auto; }
   img.emoji { display: inline; height: 1em; vertical-align: -0.12em; margin: 0 1px; }
   table + table { margin-top: 14px; }
-  .aviso { background: #fff4e5; border-left: 6px solid var(--ambar); padding: 8px 14px; font-size: 17px; margin-top: 10px; }
-  section.portada { background: var(--oscuro); color: #fff; justify-content: center; }
-  section.portada h1 { color: #fff; font-size: 44px; }
-  section.portada h2 { color: #9fd3cf; border: none; padding: 0; font-size: 27px; }
-  section.portada strong { color: #9fd3cf; }
+  .aviso { background: #fdebd3; border-left: 6px solid var(--ambar); padding: 8px 14px; font-size: 17px; margin-top: 10px; }
+  section.portada { background: linear-gradient(135deg, #6e2a12 0%, #a0461f 55%, #d9822b 100%); color: #fff; justify-content: center; }
+  section.portada .logo { background: #fff; border-radius: 10px; padding: 6px 14px; display: inline-block; margin-bottom: 26px; }
+  section.portada .logo img { height: 62px; margin: 0; }
+  section.portada h1 { color: #fff; font-size: 42px; }
+  section.portada h2 { color: #ffe2bf; border: none; padding: 0; font-size: 26px; }
+  section.portada strong { color: #ffe2bf; }
+  section.portada p { font-size: 21px; }
   section.portada header, section.portada footer { display: none; }
   section.cifras td:first-child { font-size: 38px; font-weight: bold; color: var(--rojo); text-align: center; width: 150px; }
   section.denso table { font-size: 16px; }
@@ -36,13 +42,20 @@ style: |
 <!-- _class: portada -->
 <!-- _paginate: false -->
 
+<div class="logo">
+
+![UEA](../documento/plantilla/uea-encabezado.jpg)
+
+</div>
+
 # Fundamentos, entorno organizacional y gestión de riesgos
 
 ## Entrega 01 · Guía de Práctica 1, Secciones 1, 2 y 3
 
 **Caso de estudio:** Hospital General Francisco de Orellana (HGFO), Ministerio de Salud Pública
 
-Dina Tanguila · Ingeniería en Telecomunicaciones e Informática
+**Estudiante:** Dina Tanguila · Séptimo semestre · Ingeniería en Telecomunicaciones e Informática
+**Docente:** Ing. Edwin Gustavo Fernández Sánchez, Mgs.
 Seguridad Informática · Universidad Estatal Amazónica · Diciembre 2026
 
 <!--
@@ -209,7 +222,7 @@ Los controles que más rinden son los que reducen varios riesgos a la vez: MFA y
 
 **Próxima entrega:** seguridad del sistema web (OWASP) en un laboratorio controlado.
 
-> Referencias completas en APA 7 en `documento/informe-avance-entrega-01.md` (ENISA, 2023; ISO, 2022a, 2022b; NIST, 2024; Yeo y Banfield, 2022).
+> Referencias completas en APA 7 en `documento/INFORME_AVANCE_01.pdf` (ENISA, 2023; ISO, 2022a, 2022b; NIST, 2024; Yeo y Banfield, 2022).
 
 <!--
 Una conclusión por objetivo y cerrar con el hallazgo del equipo TIC. Agradecer.

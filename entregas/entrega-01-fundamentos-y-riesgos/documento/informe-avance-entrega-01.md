@@ -8,7 +8,8 @@
 
 **Caso de estudio:** Hospital General Francisco de Orellana (Ministerio de Salud Pública del Ecuador)
 **Estudiante:** Dina Tanguila
-**Docente:** _[nombre del docente]_
+**Docente:** Ing. Edwin Gustavo Fernández Sánchez, Mgs.
+**Nivel:** Séptimo semestre
 **Fecha:** diciembre de 2026
 
 ---
@@ -63,7 +64,7 @@ Se eligió el Hospital General Francisco de Orellana por tres razones:
 
 ---
 
-## 2. Desarrollo
+## 2. Desarrollo o procedimiento
 
 ### 2.1 Escenario y ubicación
 
@@ -271,13 +272,15 @@ Yeo, L. H., & Banfield, J. (2022). Human factors in electronic health records cy
 
 ## 6. Anexos
 
+Cada evidencia está en el repositorio en PDF, en Word y en Markdown.
+
 | Anexo | Contenido | Archivo |
 |---|---|---|
-| A | Levantamiento de información pública: fuentes, método y datos reales | [levantamiento-informacion-publica.md](../evidencias/levantamiento-informacion-publica.md) y [resumen LOTAIP](../evidencias/datos-lotaip/resumen-hgfo-2026-10.md) |
-| B | Inventario y clasificación CIA de 52 activos | [inventario-activos.md](../evidencias/inventario-activos.md) |
-| C | Diagrama general del entorno tecnológico (editable) | [entorno-tecnologico.drawio](../evidencias/diagramas/entorno-tecnologico.drawio) |
-| D | Conceptos, estándares, medidas físicas y lógicas, y tabla activo–amenaza–vulnerabilidad–impacto–control | [tabla-activo-amenaza-control.md](../evidencias/tabla-activo-amenaza-control.md) |
-| E | Amenazas, perfiles de atacante, matriz de riesgos y priorización | [matriz-riesgos.md](../evidencias/matriz-riesgos.md) |
+| A | Levantamiento de información pública: fuentes, método y datos reales | [PDF](../evidencias/levantamiento-informacion-publica.pdf) · [Word](../evidencias/levantamiento-informacion-publica.docx) · [resumen LOTAIP](../evidencias/datos-lotaip/resumen-hgfo-2026-10.md) |
+| B | Inventario y clasificación CID de 52 activos | [PDF](../evidencias/inventario-activos.pdf) · [Word](../evidencias/inventario-activos.docx) |
+| C | Diagrama general del entorno tecnológico (editable) | [draw.io](../evidencias/diagramas/entorno-tecnologico.drawio) · [SVG](../evidencias/diagramas/entorno-tecnologico.svg) |
+| D | Conceptos, estándares, medidas físicas y lógicas, y tabla activo–amenaza–vulnerabilidad–impacto–control | [PDF](../evidencias/tabla-activo-amenaza-control.pdf) · [Word](../evidencias/tabla-activo-amenaza-control.docx) |
+| E | Amenazas, perfiles de atacante, matriz de riesgos y priorización | [PDF](../evidencias/matriz-riesgos.pdf) · [Word](../evidencias/matriz-riesgos.docx) |
 | F | Scripts de levantamiento, diagrama y matriz | [scripts/](../evidencias/scripts/) |
 | G | Enlace al video de la entrega | _[pendiente: enlace con acceso habilitado]_ |
-| H | Sustento científico de los riesgos y controles | [sustento-cientifico.md](../evidencias/sustento-cientifico.md) |
+| H | Sustento científico de los riesgos y controles | [PDF](../evidencias/sustento-cientifico.pdf) · [Word](../evidencias/sustento-cientifico.docx) |

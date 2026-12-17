@@ -36,12 +36,13 @@ Es el punto de partida: aquí se elige la organización que se usará en todo el
 
 ## Estado
 
-- [x] Organización elegida: **Hospital General Francisco de Orellana** (MSP), ver [levantamiento de información pública](evidencias/levantamiento-informacion-publica.md)
-- [x] Inventario y clasificación de activos: [inventario-activos.md](evidencias/inventario-activos.md)
+- [x] Organización elegida: **Hospital General Francisco de Orellana** (MSP). Levantamiento de información pública: [PDF](evidencias/levantamiento-informacion-publica.pdf) · [Word](evidencias/levantamiento-informacion-publica.docx) · [Markdown](evidencias/levantamiento-informacion-publica.md)
+- [x] Inventario y clasificación de activos: [PDF](evidencias/inventario-activos.pdf) · [Word](evidencias/inventario-activos.docx) · [Markdown](evidencias/inventario-activos.md)
 - [x] Diagrama general del entorno tecnológico: [SVG](evidencias/diagramas/entorno-tecnologico.svg) · [editable draw.io](evidencias/diagramas/entorno-tecnologico.drawio)
-- [x] Sección 2: conceptos, estándares, medidas y tabla activo–amenaza–vulnerabilidad–impacto–control ([ver](evidencias/tabla-activo-amenaza-control.md))
-- [x] Sección 3: amenazas, perfiles de atacante, matriz de riesgos y priorización ([ver](evidencias/matriz-riesgos.md), [mapa de calor](evidencias/diagramas/mapa-calor-riesgos.svg))
-- [x] Informe de avance: [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) · [INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) (38 páginas: datos informativos, introducción, desarrollo, resultados, conclusiones parciales, bibliografía APA 7 y anexos con las evidencias). Fuente: [informe-avance-entrega-01.md](documento/informe-avance-entrega-01.md); el DOCX se genera con [generar-informe.js](documento/generar-informe.js)
+- [x] Sección 2: conceptos, estándares, medidas y tabla activo–amenaza–vulnerabilidad–impacto–control: [PDF](evidencias/tabla-activo-amenaza-control.pdf) · [Word](evidencias/tabla-activo-amenaza-control.docx) · [Markdown](evidencias/tabla-activo-amenaza-control.md)
+- [x] Sección 3: amenazas, perfiles de atacante, matriz de riesgos y priorización: [PDF](evidencias/matriz-riesgos.pdf) · [Word](evidencias/matriz-riesgos.docx) · [Markdown](evidencias/matriz-riesgos.md) · [mapa de calor](evidencias/diagramas/mapa-calor-riesgos.svg)
+- [x] Informe de avance en el formato UEA (Anexo 2, informe de prácticas del componente práctico-experimental): [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) · [INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx). Fuente: [informe-avance-entrega-01.md](documento/informe-avance-entrega-01.md); los documentos Word se generan con [generar-documentos.js](documento/generar-documentos.js)
+- [x] Sustento científico de riesgos y controles: [PDF](evidencias/sustento-cientifico.pdf) · [Word](evidencias/sustento-cientifico.docx) · [Markdown](evidencias/sustento-cientifico.md)
 - [x] Diapositivas: [DIAPOSITIVAS_AVANCE_01.pdf](presentacion/DIAPOSITIVAS_AVANCE_01.pdf) (10 láminas 16:9: portada, contexto, hallazgos, activos CID, arquitectura, estándares, matriz de riesgos, riesgo prioritario, plan de tratamiento y conclusiones). Fuente Marp: [DIAPOSITIVAS_AVANCE_01.md](presentacion/DIAPOSITIVAS_AVANCE_01.md) · copia en [PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.pptx)
 - [x] Guion cronometrado: [GUION_EXPOSICION_AVANCE_01.md](guion-video/GUION_EXPOSICION_AVANCE_01.md) (6 min 15 s, lámina por lámina; explica el caso, el riesgo prioritario R02 ransomware y su tratamiento)
 - [ ] Grabar el video y agregar el enlace al Anexo G del informe
