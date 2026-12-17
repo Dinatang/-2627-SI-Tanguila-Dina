@@ -83,7 +83,16 @@ Se siguieron las reglas éticas de la guía:
 - Solo se usó **información pública**: la página institucional del hospital, el portal de transparencia del MSP y el Portal Nacional de Transparencia de la Defensoría del Pueblo.
 - **No se escanearon, probaron ni accedieron** redes, servidores ni sistemas del hospital ni de otras entidades.
 - Los datos del personal se procesaron **de forma agregada**: se contaron puestos sin registrar nombres. Los archivos originales, que contienen nombres, no se publicaron.
-- Lo que no se pudo conocer con fuentes públicas se **proyectó** de forma ficticia y está marcado en cada tabla con **[P]**. Los datos reales se marcan con **[R]** y los inferidos con **[I]**.
+- Lo que no se pudo conocer con fuentes públicas se **proyectó** de forma ficticia. Cada dato lleva una etiqueta de origen, equivalente a la convención de la guía:
+
+| Etiqueta del informe | Convención de la guía | Significado |
+|---|---|---|
+| **[R]** real | Público verificado | Observado en una fuente abierta que se cita (página del MSP, LOTAIP) |
+| **[I]** inferido | Mixto | La existencia es pública (plataformas obligatorias del MSP); su configuración local es generada |
+| **[P]** proyectado | Generado | Ficticio pero verosímil, creado para completar lo que no es público |
+| Valoraciones | Juicio del analista | Valores C, I y D, probabilidad e impacto |
+
+- Reglas de generación: solo se generó lo que no es público; lo generado es coherente con lo público y conservador para un hospital con dos personas de TIC; no se incluyen contraseñas, direcciones IP, nombres de personas ni configuraciones reales. El diagrama de red es un **modelo académico** y no representa la red real del hospital.
 - Las vulnerabilidades analizadas son **supuestas** para el caso de estudio. No son hallazgos sobre los sistemas reales del hospital.
 
 ### 2.3 Procedimiento
@@ -143,7 +152,7 @@ Los activos más críticos (valor 9 de 9) son las historias clínicas, los resul
 
 ![Diagrama general del entorno tecnológico del HGFO](../evidencias/diagramas/entorno-tecnologico.svg)
 
-*Figura 1.* Diagrama lógico del entorno tecnológico del HGFO. Elaboración propia.
+*Figura 1.* Diagrama lógico del entorno tecnológico del HGFO. Modelo académico, no representa la red real. Elaboración propia.
 
 El diagrama muestra tres niveles:
 
@@ -199,7 +208,7 @@ La matriz completa, con los 23 riesgos, la justificación de las prioridades y l
 
 ---
 
-## 4. Conclusiones
+## 4. Conclusiones parciales
 
 1. **Sobre la caracterización y el inventario.** Se caracterizó el hospital con información pública y se identificaron 52 activos. El 54 % tiene criticidad alta. Los más valiosos son los datos de salud, por el daño que causa su divulgación o alteración y por las exigencias de la LOPDP. El hospital depende mucho de plataformas del MSP que no controla, lo que convierte sus cuentas de acceso y sus equipos en el punto que debe proteger.
 2. **Sobre fundamentos y estándares.** ISO/IEC 27002:2022 y NIST CSF 2.0 permitieron proponer un control concreto para cada amenaza y comprobar que los controles cubren las seis funciones del marco. Las funciones de detección y recuperación son las más débiles, por lo que el monitoreo y la respuesta a incidentes deben reforzarse en las siguientes entregas.
