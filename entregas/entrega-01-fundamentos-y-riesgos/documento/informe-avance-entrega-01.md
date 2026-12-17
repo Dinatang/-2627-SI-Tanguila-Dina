@@ -1,15 +1,15 @@
 # Universidad Estatal Amazónica
 
-**Carrera:** Ingeniería en Telecomunicaciones e Informática
+**Carrera:** Tecnología de la Información
 **Asignatura:** Seguridad Informática (UEA-L-UFPTI-015)
 **Guía de Prácticas #01:** Diseño, análisis y evaluación de un esquema integral de seguridad informática para sistemas web, bases de datos y redes LAN e inalámbricas en un entorno organizacional controlado
 
 ## Informe de avance – Entrega 01: Fundamentos, entorno organizacional y gestión de riesgos
 
 **Caso de estudio:** Hospital General Francisco de Orellana (Ministerio de Salud Pública del Ecuador)
-**Estudiante:** Dina Tanguila
+**Estudiante:** Dina Maria Tanguila Vargas
 **Docente:** Ing. Edwin Gustavo Fernández Sánchez, Mgs.
-**Nivel:** Séptimo semestre
+**Nivel:** Séptimo semestre (2026 - 2026)
 **Fecha:** diciembre de 2026
 
 ---

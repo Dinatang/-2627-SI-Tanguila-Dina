@@ -39,7 +39,7 @@
 
 **En pantalla:** título, caso de estudio y datos de la estudiante.
 
-> Hola, soy Dina Tanguila, estudiante de Ingeniería en Telecomunicaciones e Informática de la Universidad Estatal Amazónica. Presento la Entrega 01 de Seguridad Informática: fundamentos, entorno organizacional y gestión de riesgos. El caso es el Hospital General Francisco de Orellana.
+> Hola, soy Dina Maria Tanguila Vargas, estudiante de séptimo semestre de Tecnología de la Información de la Universidad Estatal Amazónica. Presento la Entrega 01 de Seguridad Informática: fundamentos, entorno organizacional y gestión de riesgos. El caso es el Hospital General Francisco de Orellana.
 
 ### Lámina 2 · Contexto y aviso de datos (0:20 – 0:55)
 

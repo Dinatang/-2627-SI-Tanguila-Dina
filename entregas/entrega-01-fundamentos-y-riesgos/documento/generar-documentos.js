@@ -23,27 +23,29 @@ const GH = "https://github.com/Dinatang/-2627-SI-Tanguila-Dina/blob/main/";
 
 // ---------- Datos de la entrega ----------
 const DATOS = {
-  estudiante: "Dina Tanguila",
+  estudiante: "Dina Maria Tanguila Vargas",
   docente: "Ing. Edwin Gustavo Fernández Sánchez, Mgs.",
+  tutor: "ING. FERNÁNDEZ GUSTAVO",
   nivel: "Séptimo semestre",
-  carrera: "Ingeniería en Telecomunicaciones e Informática",
+  carrera: "Tecnología de la Información",
+  periodo: "2026 - 2026",
   asignatura: "Seguridad Informática (UEA-L-UFPTI-015)",
   fecha: "16 de diciembre de 2026",
   practica: "01 · Entrega 01 de la Guía de Prácticas #01",
   titulo: "Fundamentos, entorno organizacional y gestión de riesgos: caso Hospital General Francisco de Orellana (MSP)",
 };
 
-// ---------- Estilo: formato UEA con paleta cálida ----------
+// ---------- Estilo: formato UEA con paleta sobria (azul institucional) ----------
 const BODY_FONT = "Arial";
 const UEA_FONT = "Georgia";
 const C = {
-  terracota: "A0461F",
-  ambar: "D9822B",
-  marron: "3B2A22",
-  arena: "F6DDBF",
-  crema: "FDF6EC",
-  borde: "D8C3AE",
-  gris: "7A6A60",
+  primario: "1F3864", // azul marino del logo UEA
+  acento: "2F5496",
+  texto: "222A35",
+  claro: "E7ECF3",
+  zebra: "F4F6F9",
+  borde: "BFC8D3",
+  gris: "6B7280",
 };
 const A4 = { w: 11906, h: 16838 };
 const M = { top: 1814, bottom: 1417, left: 1701, right: 1701, header: 300, footer: 600 };
@@ -77,7 +79,7 @@ function inline(text, srcDir, base = {}) {
     else if (m[6] !== undefined) {
       runs.push(new ExternalHyperlink({
         link: resolveLink(m[7], srcDir),
-        children: [new TextRun({ text: m[6].replace(/\*\*/g, ""), font: BODY_FONT, ...base, color: C.terracota, underline: {} })],
+        children: [new TextRun({ text: m[6].replace(/\*\*/g, ""), font: BODY_FONT, ...base, color: C.primario, underline: {} })],
       }));
     }
     last = re.lastIndex;
@@ -111,8 +113,8 @@ function buildTable(rows, srcDir, width) {
     borders: allBorders(),
     verticalAlign: VerticalAlign.CENTER,
     margins: { top: 50, bottom: 50, left: 80, right: 80 },
-    shading: isHead ? { type: ShadingType.CLEAR, color: "auto", fill: C.terracota }
-      : zebra ? { type: ShadingType.CLEAR, color: "auto", fill: C.crema } : undefined,
+    shading: isHead ? { type: ShadingType.CLEAR, color: "auto", fill: C.primario }
+      : zebra ? { type: ShadingType.CLEAR, color: "auto", fill: C.zebra } : undefined,
     children: [new Paragraph({
       spacing: { before: 0, after: 0, line: 240 },
       children: inline(txt || "", srcDir, isHead ? { bold: true, color: "FFFFFF", size } : { size }),
@@ -169,7 +171,7 @@ async function mdToBlocks(md, srcDir, { headingOffset = 0, width = PORTRAIT_W, s
       while (i < lines.length && !lines[i].startsWith("```")) code.push(lines[i++]);
       i++;
       out.push(new Paragraph({
-        shading: { type: ShadingType.CLEAR, color: "auto", fill: C.crema },
+        shading: { type: ShadingType.CLEAR, color: "auto", fill: C.zebra },
         spacing: { before: 60, after: 120 },
         children: code.map((c, k) => new TextRun({ text: c, font: "Consolas", size: 16, break: k ? 1 : 0 })),
       }));
@@ -206,10 +208,10 @@ async function mdToBlocks(md, srcDir, { headingOffset = 0, width = PORTRAIT_W, s
       while (i < lines.length && lines[i].startsWith(">")) parts.push(lines[i++].replace(/^>\s?/, ""));
       out.push(new Paragraph({
         indent: { left: 360 },
-        shading: { type: ShadingType.CLEAR, color: "auto", fill: C.crema },
-        border: { left: { style: BorderStyle.SINGLE, size: 18, color: C.ambar, space: 8 } },
+        shading: { type: ShadingType.CLEAR, color: "auto", fill: C.zebra },
+        border: { left: { style: BorderStyle.SINGLE, size: 18, color: C.acento, space: 8 } },
         spacing: { before: 60, after: 160 },
-        children: inline(parts.join(" "), srcDir, { color: "5A4638", size: 20 }),
+        children: inline(parts.join(" "), srcDir, { color: "3F4A5A", size: 20 }),
       }));
       continue;
     }
@@ -244,7 +246,7 @@ function headerFooter(etiqueta, landscape) {
     footers: {
       default: new Footer({ children: [new Paragraph({
         alignment: AlignmentType.CENTER,
-        border: { top: { style: BorderStyle.SINGLE, size: 6, color: C.ambar, space: 4 } },
+        border: { top: { style: BorderStyle.SINGLE, size: 6, color: C.acento, space: 4 } },
         children: [
           new TextRun({ text: `${etiqueta} · `, font: BODY_FONT, size: 16, color: C.gris }),
           new TextRun({ font: BODY_FONT, size: 16, color: C.gris, children: ["Página ", PageNumber.CURRENT, " de ", PageNumber.TOTAL_PAGES] }),
@@ -267,64 +269,32 @@ function pageProps(landscape) {
 // ---------- Páginas del Anexo 2 ----------
 const center = (text, o = {}) => new Paragraph({
   alignment: AlignmentType.CENTER, spacing: { before: o.before || 0, after: o.after ?? 120 },
-  children: Array.isArray(text) ? text : [new TextRun({ text, font: o.font || UEA_FONT, size: o.size || 24, bold: o.bold, color: o.color || C.marron, italics: o.italics })],
+  children: Array.isArray(text) ? text : [new TextRun({ text, font: o.font || UEA_FONT, size: o.size || 24, bold: o.bold, color: o.color || C.texto, italics: o.italics })],
 });
 
 function portada() {
-  return [
-    center([new ImageRun({ type: "jpg", data: SELLO, transformation: { width: 400, height: 400 } })], { before: 1400, after: 900 }),
-    center("UNIVERSIDAD ESTATAL AMAZÓNICA", { size: 40, bold: true, font: BODY_FONT, color: C.marron, after: 200 }),
-    center(DATOS.carrera, { size: 24, color: C.terracota, after: 800 }),
-    center("INFORME DE PRÁCTICAS DEL COMPONENTE PRÁCTICO-EXPERIMENTAL", { size: 22, bold: true, color: C.terracota }),
-    center("Entrega 01 · Fundamentos, entorno organizacional y gestión de riesgos", { size: 22, color: C.marron }),
-    new Paragraph({ children: [new PageBreak()] }),
-  ];
-}
-
-const lbl = (label, value) => [
-  new TextRun({ text: `${label} `, font: UEA_FONT, size: 20, bold: true, color: C.marron }),
-  new TextRun({ text: value || "", font: BODY_FONT, size: 20, color: C.marron }),
-];
-
-function fichaUEA(resumen) {
-  const W = PORTRAIT_W;
-  const cLabel = 1700, cRight = 2400, cMid = W - cLabel - cRight;
-  const cols = [cLabel, cMid, cRight];
-  const b = allBorders("8C7B70");
-  const cell = (children, span, opts = {}) => new TableCell({
-    columnSpan: span, rowSpan: opts.rowSpan, borders: b, verticalAlign: opts.va || VerticalAlign.CENTER,
-    width: { size: cols.slice(opts.col || 0, (opts.col || 0) + span).reduce((a, x) => a + x, 0), type: WidthType.DXA },
-    shading: opts.fill ? { type: ShadingType.CLEAR, color: "auto", fill: opts.fill } : undefined,
-    margins: { top: 60, bottom: 60, left: 100, right: 100 },
-    children,
+  const dato = (label, value) => new Paragraph({
+    alignment: AlignmentType.CENTER, spacing: { before: 0, after: 160 },
+    children: [
+      new TextRun({ text: label, font: BODY_FONT, size: 20, bold: true, color: C.gris, break: 0 }),
+      new TextRun({ text: value, font: BODY_FONT, size: 24, bold: true, color: C.texto, break: 1 }),
+    ],
   });
-  const p = (runs, align) => new Paragraph({ alignment: align, spacing: { before: 0, after: 0 }, children: runs });
-  const filas = [
-    new TableRow({ children: [cell([p([new TextRun({ text: "INFORME DE PRÁCTICAS DEL COMPONENTE PRÁCTICO-EXPERIMENTAL", font: UEA_FONT, size: 20, bold: true, color: C.marron })], AlignmentType.CENTER)], 3, { fill: C.arena })] }),
-    new TableRow({ children: [cell([p(lbl("Nombre del Estudiante:", DATOS.estudiante))], 3)] }),
-    new TableRow({ children: [
-      cell([p(lbl("Asignatura:", DATOS.asignatura))], 2),
-      cell([p(lbl("Calificación:", ""))], 1, { rowSpan: 6, va: VerticalAlign.TOP, col: 2 }),
-    ] }),
-    new TableRow({ children: [cell([p(lbl("Docente:", DATOS.docente))], 2)] }),
-    new TableRow({ children: [cell([p(lbl("Nivel:", `${DATOS.nivel} · ${DATOS.carrera}`))], 2)] }),
-    new TableRow({ children: [cell([p(lbl("Fecha del informe:", DATOS.fecha))], 2)] }),
-    new TableRow({ children: [cell([p(lbl("Nº Práctica:", DATOS.practica))], 2)] }),
-    new TableRow({ children: [cell([p(lbl("Título de la Práctica:", DATOS.titulo))], 2)] }),
-    ...resumen.map(([titulo, texto]) => new TableRow({ children: [
-      cell([p([new TextRun({ text: titulo, font: UEA_FONT, size: 20, bold: true, color: C.marron })], AlignmentType.CENTER)], 1),
-      cell([p(inline(texto, DOC_DIR, { size: 18 }), AlignmentType.JUSTIFIED)], 2, { col: 1 }),
-    ] })),
-  ];
   return [
-    center("UNIVERSIDAD ESTATAL AMAZÓNICA", { size: 28, bold: true, after: 60 }),
-    center([new TextRun({ text: "Unidad de Organización Curricular: ", font: UEA_FONT, size: 22, bold: true, color: C.marron }), new TextRun({ text: "Profesional", font: UEA_FONT, size: 22, color: C.marron })], { after: 40 }),
-    center([new TextRun({ text: "Campo de Estudio: ", font: UEA_FONT, size: 18, bold: true, color: C.marron }), new TextRun({ text: "Profesionalizante", font: UEA_FONT, size: 22, color: C.marron })], { after: 240 }),
-    new Table({ width: { size: W, type: WidthType.DXA }, columnWidths: cols, rows: filas }),
-    center("", { before: 900, after: 0 }),
-    center("_______________________________", { font: BODY_FONT, size: 20, after: 40 }),
-    center("Firma del estudiante", { size: 20, bold: true, after: 20 }),
-    center(DATOS.estudiante, { font: BODY_FONT, size: 18, color: C.gris }),
+    center([new ImageRun({ type: "jpg", data: SELLO, transformation: { width: 250, height: 250 } })], { before: 300, after: 300 }),
+    center("UNIVERSIDAD ESTATAL AMAZÓNICA", { size: 36, bold: true, font: BODY_FONT, color: C.primario, after: 80 }),
+    center("Seguridad Informática", { size: 24, color: C.texto, after: 360 }),
+    new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 80 },
+      border: { top: { style: BorderStyle.SINGLE, size: 8, color: C.primario, space: 8 } },
+      children: [new TextRun({ text: "INFORME DE PRÁCTICAS DEL COMPONENTE PRÁCTICO-EXPERIMENTAL", font: UEA_FONT, size: 22, bold: true, color: C.primario })] }),
+    new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 400 },
+      border: { bottom: { style: BorderStyle.SINGLE, size: 8, color: C.primario, space: 8 } },
+      children: [new TextRun({ text: "Entrega 01 · Fundamentos, entorno organizacional y gestión de riesgos", font: UEA_FONT, size: 22, color: C.texto })] }),
+    dato("NOMBRE:", DATOS.estudiante.toUpperCase()),
+    dato("CARRERA:", DATOS.carrera.toUpperCase()),
+    dato("NIVEL:", DATOS.nivel.toUpperCase()),
+    dato("TUTOR:", DATOS.tutor),
+    center(DATOS.periodo, { size: 24, bold: true, font: BODY_FONT, color: C.primario, before: 300, after: 0 }),
     new Paragraph({ children: [new PageBreak()] }),
   ];
 }
@@ -336,7 +306,7 @@ function fichaEvidencia(anexo, width) {
     ["Asignatura", DATOS.asignatura],
     ["Estudiante", DATOS.estudiante],
     ["Docente", DATOS.docente],
-    ["Nivel", DATOS.nivel],
+    ["Nivel", `${DATOS.nivel} · ${DATOS.periodo}`],
     ["Práctica", "Entrega 01 · Fundamentos, entorno organizacional y gestión de riesgos"],
     ["Evidencia", anexo + " del informe de avance (caso Hospital General Francisco de Orellana)"],
   ];
@@ -346,11 +316,11 @@ function fichaEvidencia(anexo, width) {
     new Table({
       width: { size: width, type: WidthType.DXA }, columnWidths: [c1, c2],
       rows: filas.map(([k, v]) => new TableRow({ children: [
-        new TableCell({ width: { size: c1, type: WidthType.DXA }, borders: b, shading: { type: ShadingType.CLEAR, color: "auto", fill: C.arena },
+        new TableCell({ width: { size: c1, type: WidthType.DXA }, borders: b, shading: { type: ShadingType.CLEAR, color: "auto", fill: C.claro },
           margins: { top: 40, bottom: 40, left: 100, right: 100 },
-          children: [new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: k, font: UEA_FONT, size: 18, bold: true, color: C.marron })] })] }),
+          children: [new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: k, font: UEA_FONT, size: 18, bold: true, color: C.texto })] })] }),
         new TableCell({ width: { size: c2, type: WidthType.DXA }, borders: b, margins: { top: 40, bottom: 40, left: 100, right: 100 },
-          children: [new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: v, font: BODY_FONT, size: 18, color: C.marron })] })] }),
+          children: [new Paragraph({ spacing: { after: 0 }, children: [new TextRun({ text: v, font: BODY_FONT, size: 18, color: C.texto })] })] }),
       ] })),
     }),
     new Paragraph({ spacing: { after: 200 }, children: [] }),
@@ -363,30 +333,30 @@ function makeDoc(title, sections) {
     creator: DATOS.estudiante,
     title,
     styles: {
-      default: { document: { run: { font: BODY_FONT, size: 22, color: C.marron }, paragraph: { spacing: { after: 120, line: 276 } } } },
+      default: { document: { run: { font: BODY_FONT, size: 22, color: C.texto }, paragraph: { spacing: { after: 120, line: 276 } } } },
       paragraphStyles: [
         { id: "Title", name: "Title", basedOn: "Normal", next: "Normal", quickFormat: true,
-          run: { font: UEA_FONT, size: 34, bold: true, color: C.terracota },
+          run: { font: UEA_FONT, size: 34, bold: true, color: C.primario },
           paragraph: { spacing: { before: 0, after: 200 }, keepNext: true } },
         { id: "Heading1", name: "Heading 1", basedOn: "Normal", next: "Normal", quickFormat: true,
-          run: { font: UEA_FONT, size: 30, bold: true, color: C.terracota },
+          run: { font: UEA_FONT, size: 30, bold: true, color: C.primario },
           paragraph: { spacing: { before: 360, after: 160 }, keepNext: true, outlineLevel: 0,
-            border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: C.ambar, space: 4 } } } },
+            border: { bottom: { style: BorderStyle.SINGLE, size: 6, color: C.acento, space: 4 } } } },
         { id: "Heading2", name: "Heading 2", basedOn: "Normal", next: "Normal", quickFormat: true,
-          run: { font: UEA_FONT, size: 25, bold: true, color: C.marron },
+          run: { font: UEA_FONT, size: 25, bold: true, color: C.texto },
           paragraph: { spacing: { before: 240, after: 120 }, keepNext: true, outlineLevel: 1 } },
         { id: "Heading3", name: "Heading 3", basedOn: "Normal", next: "Normal", quickFormat: true,
-          run: { font: UEA_FONT, size: 23, bold: true, color: C.ambar },
+          run: { font: UEA_FONT, size: 23, bold: true, color: C.acento },
           paragraph: { spacing: { before: 200, after: 100 }, keepNext: true, outlineLevel: 2 } },
         { id: "Heading4", name: "Heading 4", basedOn: "Normal", next: "Normal", quickFormat: true,
-          run: { font: UEA_FONT, size: 22, bold: true, italics: true, color: C.marron },
+          run: { font: UEA_FONT, size: 22, bold: true, italics: true, color: C.texto },
           paragraph: { spacing: { before: 160, after: 80 }, keepNext: true, outlineLevel: 3 } },
       ],
     },
     numbering: {
       config: [
         { reference: "bullets", levels: [{ level: 0, format: LevelFormat.BULLET, text: "•", alignment: AlignmentType.LEFT,
-          style: { paragraph: { indent: { left: 540, hanging: 270 } }, run: { color: C.ambar } } }] },
+          style: { paragraph: { indent: { left: 540, hanging: 270 } }, run: { color: C.acento } } }] },
         { reference: "numbers", levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT,
           style: { paragraph: { indent: { left: 540, hanging: 300 } } } }] },
       ],
@@ -398,20 +368,10 @@ function makeDoc(title, sections) {
 async function informe() {
   const md = fs.readFileSync(path.join(DOC_DIR, "informe-avance-entrega-01.md"), "utf8");
   const body = md.slice(md.indexOf("## Resumen"));
-  const nRef = (md.split("## 5. Bibliografía")[1].split("## 6. Anexos")[0].match(/^\S.*\(\d{4}[a-z]?\)\./gm) || []).length;
-  const resumen = [
-    ["Introducción", "Fundamentación teórica (tríada CID, ISO/IEC 27001 y 27002:2022, NIST CSF 2.0), antecedentes del sector salud en el mundo y en Ecuador, justificación y objetivos. Sección 1."],
-    ["Desarrollo o procedimiento", "Práctica de escritorio con información pública (página del MSP y LOTAIP), sin pruebas sobre sistemas reales. Cuatro fases: levantamiento, inventario y clasificación, fundamentos y estándares, y gestión del riesgo. Sección 2."],
-    ["Resultados", "52 activos clasificados por confidencialidad, integridad y disponibilidad (28 de criticidad alta); diagrama del entorno; 23 combinaciones activo–amenaza–control con ISO/IEC 27002 y NIST CSF 2.0; 23 riesgos: 12 críticos sin controles y ninguno crítico ni alto con los controles propuestos. Sección 3."],
-    ["Conclusiones", "El ransomware (R02) y el phishing dirigido (R09) encabezan los riesgos; los datos de salud son los activos más valiosos; un equipo TIC de dos personas agrava todos los riesgos. Sección 4."],
-    ["Bibliografía", `${nRef} referencias en formato APA 7, publicadas entre 2021 y 2026. Sección 5.`],
-    ["Anexos", "A–H: levantamiento de información pública, inventario CID, diagrama, tabla activo–amenaza–control, matriz de riesgos, scripts, video y sustento científico, en PDF y Word. Sección 6."],
-  ];
   const etiqueta = "Seguridad Informática · Informe de avance, Entrega 01";
   const doc = makeDoc("Informe de avance – Entrega 01", [
     { properties: { ...pageProps(false), titlePage: false }, ...headerFooter(etiqueta, false), children: [
       ...portada(),
-      ...fichaUEA(resumen),
       new Paragraph({ heading: HeadingLevel.HEADING_1, children: [new TextRun({ text: "Índice" })] }),
       new TableOfContents("Índice", { hyperlink: true, headingStyleRange: "1-2" }),
       new Paragraph({ children: [new PageBreak()] }),

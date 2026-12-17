@@ -7,34 +7,33 @@ title: Entrega 01 – Hospital General Francisco de Orellana
 header: "Universidad Estatal Amazónica · Seguridad Informática · Entrega 01"
 footer: "🟢 público verificado · 🟣 generado · 🟢🟣 mixto · ⚪ juicio del analista"
 style: |
-  :root { --terra: #a0461f; --ambar: #d9822b; --marron: #3b2a22; --arena: #f6ddbf; --crema: #fdf6ec; --rojo: #b23a1d; }
-  section { font-family: "Segoe UI", Arial, sans-serif; font-size: 23px; color: var(--marron); padding: 56px 64px 50px; background: linear-gradient(180deg, #fffaf3 0%, #fdf1e2 100%); }
-  header { color: #9a7b66; font-size: 14px; top: 18px; }
-  footer { color: #9a7b66; font-size: 13px; }
-  section::after { color: var(--terra); font-weight: bold; font-size: 16px; }
-  h1 { color: var(--terra); font-family: Georgia, serif; font-size: 42px; margin-bottom: 8px; }
-  h2 { color: var(--marron); font-family: Georgia, serif; font-size: 30px; margin: 0 0 16px; padding-left: 14px; border-left: 8px solid var(--ambar); }
-  h3 { color: var(--terra); font-size: 22px; margin: 8px 0 4px; }
-  strong { color: var(--terra); }
+  :root { --azul: #1f3864; --acento: #2f5496; --texto: #222a35; --claro: #e7ecf3; --zebra: #f4f6f9; --gris: #6b7280; --rojo: #b42318; }
+  section { font-family: "Segoe UI", Arial, sans-serif; font-size: 23px; color: var(--texto); padding: 56px 64px 50px; background: #ffffff; border-top: 10px solid var(--azul); }
+  header { color: var(--gris); font-size: 14px; top: 22px; }
+  footer { color: var(--gris); font-size: 13px; }
+  section::after { color: var(--azul); font-weight: bold; font-size: 16px; }
+  h1 { color: var(--azul); font-family: Georgia, serif; font-size: 42px; margin-bottom: 8px; }
+  h2 { color: var(--azul); font-family: Georgia, serif; font-size: 30px; margin: 0 0 16px; padding-bottom: 6px; border-bottom: 2px solid var(--claro); }
+  h3 { color: var(--acento); font-size: 22px; margin: 8px 0 4px; }
+  strong { color: var(--azul); }
   table { font-size: 18px; border-collapse: collapse; margin: 0 auto; }
-  th { background: var(--terra); color: #fff; padding: 6px 10px; }
-  td { padding: 5px 10px; border-bottom: 1px solid #e6cdb4; background: #fffdf9; }
-  tr:nth-child(even) td { background: var(--crema); }
-  blockquote { border: none; color: #8a6a55; font-size: 15px; margin-top: 12px; padding: 0; }
-  code { background: var(--arena); color: var(--marron); }
+  th { background: var(--azul); color: #fff; padding: 6px 10px; }
+  td { padding: 5px 10px; border-bottom: 1px solid #d5dbe3; background: #fff; }
+  tr:nth-child(even) td { background: var(--zebra); }
+  blockquote { border: none; color: var(--gris); font-size: 15px; margin-top: 12px; padding: 0; }
+  code { background: var(--claro); color: var(--texto); }
   img:not(.emoji) { display: block; margin: 0 auto; }
   img.emoji { display: inline; height: 1em; vertical-align: -0.12em; margin: 0 1px; }
   table + table { margin-top: 14px; }
-  .aviso { background: #fdebd3; border-left: 6px solid var(--ambar); padding: 8px 14px; font-size: 17px; margin-top: 10px; }
-  section.portada { background: linear-gradient(135deg, #6e2a12 0%, #a0461f 55%, #d9822b 100%); color: #fff; justify-content: center; }
-  section.portada .logo { background: #fff; border-radius: 10px; padding: 6px 14px; display: inline-block; margin-bottom: 26px; }
-  section.portada .logo img { height: 62px; margin: 0; }
-  section.portada h1 { color: #fff; font-size: 42px; }
-  section.portada h2 { color: #ffe2bf; border: none; padding: 0; font-size: 26px; }
-  section.portada strong { color: #ffe2bf; }
-  section.portada p { font-size: 21px; }
+  .aviso { background: var(--zebra); border-left: 6px solid var(--acento); padding: 8px 14px; font-size: 17px; margin-top: 10px; }
+  section.portada { background: #ffffff; border-top: none; border-left: 22px solid var(--azul); justify-content: center; padding-left: 80px; }
+  section.portada .logo { margin-bottom: 24px; }
+  section.portada .logo img { height: 66px; margin: 0; }
+  section.portada h1 { color: var(--azul); font-size: 40px; }
+  section.portada h2 { color: var(--acento); border: none; padding: 0; font-size: 25px; }
+  section.portada p { font-size: 20px; }
   section.portada header, section.portada footer { display: none; }
-  section.cifras td:first-child { font-size: 38px; font-weight: bold; color: var(--rojo); text-align: center; width: 150px; }
+  section.cifras td:first-child { font-size: 38px; font-weight: bold; color: var(--azul); text-align: center; width: 150px; }
   section.denso table { font-size: 16px; }
   section.denso td, section.denso th { padding: 3px 8px; }
 ---
@@ -54,9 +53,9 @@ style: |
 
 **Caso de estudio:** Hospital General Francisco de Orellana (HGFO), Ministerio de Salud Pública
 
-**Estudiante:** Dina Tanguila · Séptimo semestre · Ingeniería en Telecomunicaciones e Informática
-**Docente:** Ing. Edwin Gustavo Fernández Sánchez, Mgs.
-Seguridad Informática · Universidad Estatal Amazónica · Diciembre 2026
+**Estudiante:** Dina Maria Tanguila Vargas · Séptimo semestre · Tecnología de la Información
+**Tutor:** Ing. Fernández Gustavo
+Seguridad Informática · Universidad Estatal Amazónica · 2026 - 2026
 
 <!--
 Presentarse y decir que es la primera de cuatro entregas: Secciones 1, 2 y 3. Es una práctica documental: no se hicieron pruebas sobre sistemas.
