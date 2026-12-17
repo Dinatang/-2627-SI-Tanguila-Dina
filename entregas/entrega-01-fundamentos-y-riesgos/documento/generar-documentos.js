@@ -1,6 +1,7 @@
 // Genera, con el formato UEA del Anexo 2 (informe de prácticas del componente práctico-experimental):
 //   documento/INFORME_AVANCE_01.docx           a partir de documento/informe-avance-entrega-01.md
 //   evidencias/<nombre>.docx                    a partir de cada evidencia en Markdown
+//   guion-video/GUION_EXPOSICION_AVANCE_01.docx a partir del guion en Markdown
 // Uso: node generar-documentos.js   (requiere los paquetes npm "docx" y "sharp")
 // Los PDF se obtienen abriendo cada DOCX en Word: Archivo > Guardar como > PDF
 // (en el informe, antes, clic derecho sobre el índice > Actualizar campos).
@@ -300,7 +301,7 @@ function portada() {
 }
 
 // Ficha corta al inicio de cada evidencia
-function fichaEvidencia(anexo, width) {
+function fichaEvidencia(anexo, width, descripcion) {
   const filas = [
     ["Universidad", "Universidad Estatal Amazónica · " + DATOS.carrera],
     ["Asignatura", DATOS.asignatura],
@@ -308,7 +309,7 @@ function fichaEvidencia(anexo, width) {
     ["Docente", DATOS.docente],
     ["Nivel", `${DATOS.nivel} · ${DATOS.periodo}`],
     ["Práctica", "Entrega 01 · Fundamentos, entorno organizacional y gestión de riesgos"],
-    ["Evidencia", anexo + " del informe de avance (caso Hospital General Francisco de Orellana)"],
+    [descripcion ? "Documento" : "Evidencia", descripcion || anexo + " del informe de avance (caso Hospital General Francisco de Orellana)"],
   ];
   const c1 = 2200, c2 = width - c1;
   const b = allBorders(C.borde);
@@ -389,18 +390,24 @@ const EVIDENCIAS = [
   { file: "sustento-cientifico.md", anexo: "Anexo H", landscape: false },
 ];
 
+const GUION = {
+  dir: path.join(ENTREGA, "guion-video"), file: "GUION_EXPOSICION_AVANCE_01.md", anexo: "Guion del video", landscape: false,
+  descripcion: "Guion cronometrado de la exposición en video (5 a 7 minutos), lámina por lámina",
+};
+
 async function evidencia(e) {
-  const file = path.join(EVID, e.file);
+  const dir = e.dir || EVID;
+  const file = path.join(dir, e.file);
   const md = fs.readFileSync(file, "utf8");
   const h1 = (md.match(/^#\s+(.*)$/m) || [, e.file])[1];
   const width = e.landscape ? LANDSCAPE_W : PORTRAIT_W;
-  const blocks = await mdToBlocks(md, EVID, { headingOffset: 0, width, skipH1: true });
+  const blocks = await mdToBlocks(md, dir, { headingOffset: 0, width, skipH1: true });
   return makeDoc(h1, [{
     properties: pageProps(e.landscape),
     ...headerFooter(`Entrega 01 · ${e.anexo}`, e.landscape),
     children: [
       new Paragraph({ heading: HeadingLevel.TITLE, children: [new TextRun({ text: h1 })] }),
-      ...fichaEvidencia(e.anexo, width),
+      ...fichaEvidencia(e.anexo, width, e.descripcion),
       ...blocks,
     ],
   }]);
@@ -414,7 +421,7 @@ async function main() {
     console.log("Generado:", target);
   };
   await write(await informe(), path.join(DOC_DIR, "INFORME_AVANCE_01.docx"));
-  for (const e of EVIDENCIAS) await write(await evidencia(e), path.join(EVID, e.file.replace(/\.md$/, ".docx")));
+  for (const e of [...EVIDENCIAS, GUION]) await write(await evidencia(e), path.join(e.dir || EVID, e.file.replace(/\.md$/, ".docx")));
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });
