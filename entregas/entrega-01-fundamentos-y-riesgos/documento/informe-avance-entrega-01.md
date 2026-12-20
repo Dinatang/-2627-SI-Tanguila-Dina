@@ -282,5 +282,5 @@ Cada evidencia está en el repositorio en PDF, en Word y en Markdown.
 | D | Conceptos, estándares, medidas físicas y lógicas, y tabla activo–amenaza–vulnerabilidad–impacto–control | [PDF](../evidencias/tabla-activo-amenaza-control.pdf) · [Word](../evidencias/tabla-activo-amenaza-control.docx) |
 | E | Amenazas, perfiles de atacante, matriz de riesgos y priorización | [PDF](../evidencias/matriz-riesgos.pdf) · [Word](../evidencias/matriz-riesgos.docx) |
 | F | Scripts de levantamiento, diagrama y matriz | [scripts/](../evidencias/scripts/) |
-| G | Enlace al video de la entrega | _[pendiente: enlace con acceso habilitado]_ |
+| G | Video de la exposición (aprox. 7 min, riesgo prioritario R02) | [Ver video en GitHub](https://github.com/Dinatang/-2627-SI-Tanguila-Dina/blob/main/entregas/entrega-01-fundamentos-y-riesgos/video/VIDEO_EXPOSICION_AVANCE_01.mp4) |
 | H | Sustento científico de los riesgos y controles | [PDF](../evidencias/sustento-cientifico.pdf) · [Word](../evidencias/sustento-cientifico.docx) |

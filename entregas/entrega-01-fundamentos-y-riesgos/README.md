@@ -32,6 +32,7 @@ Es el punto de partida: aquí se elige la organización que se usará en todo el
 | [documento/](documento/) | Informe de avance en formato UEA: introducción, desarrollo, resultados, conclusiones, bibliografía (APA 7) y anexos. |
 | [presentacion/](presentacion/) | Diapositivas de apoyo para exponer. |
 | [guion-video/](guion-video/) | Guion cronometrado para grabar el video. |
+| [video/](video/) | Video de la exposición (MP4). |
 | [evidencias/](evidencias/) | Diagramas, matrices, scripts y capturas. |
 
 ## Estado
@@ -45,4 +46,4 @@ Es el punto de partida: aquí se elige la organización que se usará en todo el
 - [x] Sustento científico de riesgos y controles: [PDF](evidencias/sustento-cientifico.pdf) · [Word](evidencias/sustento-cientifico.docx) · [Markdown](evidencias/sustento-cientifico.md)
 - [x] Diapositivas: [DIAPOSITIVAS_AVANCE_01.pdf](presentacion/DIAPOSITIVAS_AVANCE_01.pdf) (10 láminas 16:9: portada, contexto, hallazgos, activos CID, arquitectura, estándares, matriz de riesgos, riesgo prioritario, plan de tratamiento y conclusiones). Fuente Marp: [DIAPOSITIVAS_AVANCE_01.md](presentacion/DIAPOSITIVAS_AVANCE_01.md) · copia en [PowerPoint](presentacion/DIAPOSITIVAS_AVANCE_01.pptx)
 - [x] Guion cronometrado: [PDF](guion-video/GUION_EXPOSICION_AVANCE_01.pdf) · [Word](guion-video/GUION_EXPOSICION_AVANCE_01.docx) · [Markdown](guion-video/GUION_EXPOSICION_AVANCE_01.md) (6 min 15 s, lámina por lámina; explica el caso, el riesgo prioritario R02 ransomware y su tratamiento)
-- [ ] Grabar el video y agregar el enlace al Anexo G del informe
+- [x] Video de la exposición (aprox. 7 min): [VIDEO_EXPOSICION_AVANCE_01.mp4](video/VIDEO_EXPOSICION_AVANCE_01.mp4). También enlazado en el Anexo G del informe
