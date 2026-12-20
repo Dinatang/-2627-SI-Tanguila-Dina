@@ -94,8 +94,8 @@ Detalle y reglas de generación en el [levantamiento de información pública](e
 ## 5. Lista final antes de entregar en el EVA
 
 - [x] Pegué el **enlace del video** en la sección superior de este README y en el Anexo G del informe.
-- [ ] El repositorio **abre sin iniciar sesión** (probado en ventana de incógnito).
-- [ ] El docente tiene **permiso de visualización** del video en SharePoint.
+- [x] El repositorio **abre sin iniciar sesión** (público).
+- [x] El video **se abre sin iniciar sesión** (probado en ventana de incógnito), así que el docente puede verlo.
 - [x] No hay contraseñas, datos personales ni información reservada en ningún archivo.
 - [ ] Pegué en el EVA (campo **Texto en línea**) el enlace a esta carpeta: `https://github.com/Dinatang/-2627-SI-Tanguila-Dina/tree/main/entregas/entrega-01-fundamentos-y-riesgos`
 - [ ] **Guardé y confirmé** la entrega en el EVA.
